@@ -1,0 +1,2743 @@
+﻿{
+    "modelPhoto":  {
+                       "url":  "assets/softpink-model-1.jpg",
+                       "label":  "Signature Soft Pink (Default)"
+                   },
+    "banner":  {
+                   "badge":  "✦ Selaras dalam Anggun ✦",
+                   "title":  "Test",
+                   "desc":  "KAMAYA merupakan aplikasi rekomendasi dan inspirasi fashion kebaya yang membantu pengguna menemukan kombinasi kebaya, rok, dan makeup yang serasi. Aplikasi ini juga menyediakan informasi MUA, harga jasa, rating, portofolio hasil makeup, serta rekomendasi produk busana asli yang dapat dibeli langsung ke marketplace online resmi.",
+                   "btnPrimaryText":  "Mulai Eksplorasi",
+                   "btnSecondaryText":  "Coba Mix \u0026 Match"
+               },
+    "kebayaGallery":  [
+                          {
+                              "id":  "kg-1",
+                              "title":  "Kebaya Kutubaru Brokat Soft Pink",
+                              "category":  "Soft \u0026 Feminine",
+                              "img":  "assets/softpink-model-1.jpg",
+                              "color":  "Dusty Pink",
+                              "desc":  "Potongan klasik dengan aksen kutubaru modern berpadu selendang satin."
+                          },
+                          {
+                              "id":  "kg-2",
+                              "title":  "Kebaya Encim Modern Sage Green",
+                              "category":  "Fresh \u0026 Modern",
+                              "img":  "https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                              "color":  "Sage Green",
+                              "desc":  "Bordir kerawang anggun dengan nuansa floral pastel lembut."
+                          },
+                          {
+                              "id":  "kg-3",
+                              "title":  "Kebaya Kartini Satin Maroon Bold",
+                              "category":  "Bold \u0026 Luxury",
+                              "img":  "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                              "color":  "Maroon",
+                              "desc":  "Siluet ramping berkerah tinggi dengan detail payet mutiara emas."
+                          },
+                          {
+                              "id":  "kg-4",
+                              "title":  "Kebaya Bali Modern Lilac Lavender",
+                              "category":  "Elegan Tradisional",
+                              "img":  "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                              "color":  "Lilac",
+                              "desc":  "Dilengkapi obi prada senada yang mempertegas lekuk tubuh anggun."
+                          }
+                      ],
+    "makeupInspirations":  [
+                               {
+                                   "id":  "mi-1",
+                                   "title":  "Soft Pink Glow Wisuda",
+                                   "style":  "Natural Fresh",
+                                   "img":  "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                   "lipstick":  "Nude Rose / Peachy Pink",
+                                   "kebayaPair":  "Soft Pink \u0026 Dusty Rose"
+                               },
+                               {
+                                   "id":  "mi-2",
+                                   "title":  "Velvet Wine Bold Glam",
+                                   "style":  "Bold Elegance",
+                                   "img":  "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                   "lipstick":  "Deep Maroon / Plum Wine",
+                                   "kebayaPair":  "Kebaya Maroon \u0026 Hitam"
+                               },
+                               {
+                                   "id":  "mi-3",
+                                   "title":  "Dewy Coral Lamaran Modern",
+                                   "style":  "Soft Glam",
+                                   "img":  "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                   "lipstick":  "Coral Nude Matte",
+                                   "kebayaPair":  "Sage Green \u0026 Champagne"
+                               },
+                               {
+                                   "id":  "mi-4",
+                                   "title":  "Tradisional Paes Ayu Jawani",
+                                   "style":  "Tradisional Anggun",
+                                   "img":  "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                   "lipstick":  "Classic Red / Terracotta",
+                                   "kebayaPair":  "Kutubaru Klasik \u0026 Kebaya Adat"
+                               }
+                           ],
+    "bookings":  [
+                     {
+                         "bookingDate":  "2026-12-01",
+                         "id":  "TEST-BK-002",
+                         "muaName":  "Alya Beauty Touch",
+                         "clientName":  "Nadia Test Visitor",
+                         "serviceName":  "Paket Wisuda/Kondangan Standard",
+                         "bookingTime":  "06:00 Pagi",
+                         "notes":  "Test booking dari pengunjung",
+                         "clientPhone":  "08123456789",
+                         "servicePrice":  "Rp 180.000",
+                         "muaId":  "mua-1",
+                         "status":  "Dikonfirmasi MUA",
+                         "createdAt":  "2026-11-26 19:13"
+                     },
+                     {
+                         "bookingDate":  "2026-12-01",
+                         "id":  "TEST-BK-002",
+                         "muaName":  "Alya Beauty Touch",
+                         "clientName":  "Nadia Test Visitor",
+                         "serviceName":  "Paket Wisuda/Kondangan Standard",
+                         "bookingTime":  "06:00 Pagi",
+                         "notes":  "Test booking dari pengunjung",
+                         "clientPhone":  "08123456789",
+                         "servicePrice":  "Rp 180.000",
+                         "muaId":  "mua-1",
+                         "status":  "Dikonfirmasi MUA",
+                         "createdAt":  "2026-11-26 19:04"
+                     },
+                     {
+                         "bookingDate":  "2026-12-01",
+                         "id":  "TEST-BK-002",
+                         "muaName":  "Alya Beauty Touch",
+                         "clientName":  "Nadia Test Visitor",
+                         "serviceName":  "Paket Wisuda/Kondangan Standard",
+                         "bookingTime":  "06:00 Pagi",
+                         "notes":  "Test booking dari pengunjung",
+                         "clientPhone":  "08123456789",
+                         "servicePrice":  "Rp 180.000",
+                         "muaId":  "mua-1",
+                         "status":  "Dikonfirmasi MUA",
+                         "createdAt":  "2026-11-26 19:03"
+                     },
+                     {
+                         "bookingDate":  "2026-12-01",
+                         "id":  "TEST-BK-002",
+                         "muaName":  "Alya Beauty Touch",
+                         "clientName":  "Nadia Test Visitor",
+                         "serviceName":  "Paket Wisuda/Kondangan Standard",
+                         "bookingTime":  "06:00 Pagi",
+                         "notes":  "Test booking dari pengunjung",
+                         "clientPhone":  "08123456789",
+                         "servicePrice":  "Rp 180.000",
+                         "muaId":  "mua-1",
+                         "status":  "Dikonfirmasi MUA",
+                         "createdAt":  "2026-11-26 18:57"
+                     },
+                     {
+                         "bookingDate":  "2026-12-01",
+                         "id":  "TEST-BK-002",
+                         "muaName":  "Alya Beauty Touch",
+                         "clientName":  "Nadia Test Visitor",
+                         "serviceName":  "Paket Wisuda/Kondangan Standard",
+                         "bookingTime":  "06:00 Pagi",
+                         "notes":  "Test booking dari pengunjung",
+                         "clientPhone":  "08123456789",
+                         "servicePrice":  "Rp 180.000",
+                         "muaId":  "mua-1",
+                         "status":  "Dikonfirmasi MUA",
+                         "createdAt":  "2026-11-24 14:58"
+                     },
+                     {
+                         "bookingDate":  "2026-12-01",
+                         "id":  "TEST-BK-002",
+                         "muaName":  "Alya Beauty Touch",
+                         "clientName":  "Nadia Test Visitor",
+                         "serviceName":  "Paket Wisuda/Kondangan Standard",
+                         "bookingTime":  "06:00 Pagi",
+                         "notes":  "Test booking dari pengunjung",
+                         "clientPhone":  "08123456789",
+                         "servicePrice":  "Rp 180.000",
+                         "muaId":  "mua-1",
+                         "status":  "Dikonfirmasi MUA",
+                         "createdAt":  "2026-11-24 14:44"
+                     },
+                     {
+                         "bookingDate":  "2026-12-01",
+                         "id":  "TEST-BK-002",
+                         "muaName":  "Alya Beauty Touch",
+                         "clientName":  "Nadia Test Visitor",
+                         "serviceName":  "Paket Wisuda/Kondangan Standard",
+                         "bookingTime":  "06:00 Pagi",
+                         "notes":  "Test booking dari pengunjung",
+                         "clientPhone":  "08123456789",
+                         "servicePrice":  "Rp 180.000",
+                         "muaId":  "mua-1",
+                         "status":  "Dikonfirmasi MUA",
+                         "createdAt":  "2026-11-18 13:53"
+                     },
+                     {
+                         "bookingDate":  "2026-12-01",
+                         "id":  "TEST-BK-002",
+                         "muaName":  "Alya Beauty Touch",
+                         "clientName":  "Nadia Test Visitor",
+                         "serviceName":  "Paket Wisuda/Kondangan Standard",
+                         "bookingTime":  "06:00 Pagi",
+                         "notes":  "Test booking dari pengunjung",
+                         "clientPhone":  "08123456789",
+                         "servicePrice":  "Rp 180.000",
+                         "muaId":  "mua-1",
+                         "status":  "Dikonfirmasi MUA",
+                         "createdAt":  "2026-11-18 13:41"
+                     },
+                     {
+                         "bookingDate":  "2026-12-01",
+                         "id":  "TEST-BK-002",
+                         "muaName":  "Alya Beauty Touch",
+                         "clientName":  "Nadia Test Visitor",
+                         "serviceName":  "Paket Wisuda/Kondangan Standard",
+                         "bookingTime":  "06:00 Pagi",
+                         "notes":  "Test booking dari pengunjung",
+                         "clientPhone":  "08123456789",
+                         "servicePrice":  "Rp 180.000",
+                         "muaId":  "mua-1",
+                         "status":  "Dikonfirmasi MUA",
+                         "createdAt":  "2026-11-18 13:38"
+                     },
+                     {
+                         "bookingDate":  "2026-12-01",
+                         "id":  "TEST-BK-002",
+                         "muaName":  "Alya Beauty Touch",
+                         "clientName":  "Nadia Test Visitor",
+                         "serviceName":  "Paket Wisuda/Kondangan Standard",
+                         "bookingTime":  "06:00 Pagi",
+                         "notes":  "Test booking dari pengunjung",
+                         "clientPhone":  "08123456789",
+                         "servicePrice":  "Rp 180.000",
+                         "muaId":  "mua-1",
+                         "status":  "Dikonfirmasi MUA",
+                         "createdAt":  "2026-11-18 13:38"
+                     },
+                     {
+                         "bookingDate":  "2026-12-01",
+                         "id":  "TEST-BK-002",
+                         "muaName":  "Alya Beauty Touch",
+                         "clientName":  "Nadia Test Visitor",
+                         "serviceName":  "Paket Wisuda/Kondangan Standard",
+                         "bookingTime":  "06:00 Pagi",
+                         "notes":  "Test booking dari pengunjung",
+                         "clientPhone":  "08123456789",
+                         "servicePrice":  "Rp 180.000",
+                         "muaId":  "mua-1",
+                         "status":  "Dikonfirmasi MUA",
+                         "createdAt":  "2026-11-18 13:35"
+                     },
+                     {
+                         "bookingDate":  "2026-12-01",
+                         "id":  "TEST-BK-002",
+                         "muaName":  "Alya Beauty Touch",
+                         "clientName":  "Nadia Test Visitor",
+                         "serviceName":  "Paket Wisuda/Kondangan Standard",
+                         "bookingTime":  "06:00 Pagi",
+                         "notes":  "Test booking dari pengunjung",
+                         "clientPhone":  "08123456789",
+                         "servicePrice":  "Rp 180.000",
+                         "muaId":  "mua-1",
+                         "status":  "Dikonfirmasi MUA",
+                         "createdAt":  "2026-11-18 13:15"
+                     },
+                     {
+                         "bookingDate":  "2026-12-01",
+                         "id":  "TEST-BK-002",
+                         "muaName":  "Alya Beauty Touch",
+                         "clientName":  "Nadia Test Visitor",
+                         "serviceName":  "Paket Wisuda/Kondangan Standard",
+                         "bookingTime":  "06:00 Pagi",
+                         "notes":  "Test booking dari pengunjung",
+                         "clientPhone":  "08123456789",
+                         "servicePrice":  "Rp 180.000",
+                         "muaId":  "mua-1",
+                         "status":  "Dikonfirmasi MUA",
+                         "createdAt":  "2026-11-14 21:10"
+                     },
+                     {
+                         "bookingDate":  "2026-12-01",
+                         "id":  "TEST-BK-002",
+                         "muaName":  "Alya Beauty Touch",
+                         "clientName":  "Nadia Test Visitor",
+                         "serviceName":  "Paket Wisuda/Kondangan Standard",
+                         "bookingTime":  "06:00 Pagi",
+                         "notes":  "Test booking dari pengunjung",
+                         "clientPhone":  "08123456789",
+                         "servicePrice":  "Rp 180.000",
+                         "muaId":  "mua-1",
+                         "status":  "Dikonfirmasi MUA",
+                         "createdAt":  "2026-11-14 20:57"
+                     },
+                     {
+                         "bookingDate":  "2026-12-01",
+                         "id":  "TEST-BK-002",
+                         "muaName":  "Alya Beauty Touch",
+                         "clientName":  "Nadia Test Visitor",
+                         "serviceName":  "Paket Wisuda/Kondangan Standard",
+                         "bookingTime":  "06:00 Pagi",
+                         "notes":  "Test booking dari pengunjung",
+                         "clientPhone":  "08123456789",
+                         "servicePrice":  "Rp 180.000",
+                         "muaId":  "mua-1",
+                         "status":  "Dikonfirmasi MUA",
+                         "createdAt":  "2026-11-14 20:53"
+                     },
+                     {
+                         "bookingDate":  "2026-12-01",
+                         "id":  "TEST-BK-001",
+                         "muaName":  "Alya Beauty Touch",
+                         "clientName":  "Nadia Test",
+                         "serviceName":  "Paket Wisuda",
+                         "bookingTime":  "06:00 Pagi",
+                         "notes":  "Test",
+                         "clientPhone":  "08123456789",
+                         "servicePrice":  "Rp 180.000",
+                         "muaId":  "mua-1",
+                         "status":  "Menunggu Konfirmasi MUA",
+                         "createdAt":  "2026-11-14 20:53"
+                     }
+                 ],
+    "feedbacks":  [
+                      {
+                          "email":  "visitor@test.com",
+                          "message":  "Aplikasi Kamaya sangat cantik dan responsif!",
+                          "category":  "Fitur aplikasi",
+                          "name":  "Visitor Anonim",
+                          "id":  "fb-1795695209161",
+                          "reviewed":  false,
+                          "date":  "2026-11-26"
+                      },
+                      {
+                          "email":  "visitor@test.com",
+                          "message":  "Aplikasi Kamaya sangat cantik dan responsif!",
+                          "category":  "Fitur aplikasi",
+                          "name":  "Visitor Anonim",
+                          "id":  "fb-1795694671037",
+                          "reviewed":  false,
+                          "date":  "2026-11-26"
+                      },
+                      {
+                          "email":  "visitor@test.com",
+                          "message":  "Aplikasi Kamaya sangat cantik dan responsif!",
+                          "category":  "Fitur aplikasi",
+                          "name":  "Visitor Anonim",
+                          "id":  "fb-1795694590107",
+                          "reviewed":  false,
+                          "date":  "2026-11-26"
+                      },
+                      {
+                          "email":  "visitor@test.com",
+                          "message":  "Aplikasi Kamaya sangat cantik dan responsif!",
+                          "category":  "Fitur aplikasi",
+                          "name":  "Visitor Anonim",
+                          "id":  "fb-1795694232028",
+                          "reviewed":  false,
+                          "date":  "2026-11-26"
+                      },
+                      {
+                          "email":  "visitor@test.com",
+                          "message":  "Aplikasi Kamaya sangat cantik dan responsif!",
+                          "category":  "Fitur aplikasi",
+                          "name":  "Visitor Anonim",
+                          "id":  "fb-1795507119006",
+                          "reviewed":  false,
+                          "date":  "2026-11-24"
+                      },
+                      {
+                          "email":  "visitor@test.com",
+                          "message":  "Aplikasi Kamaya sangat cantik dan responsif!",
+                          "category":  "Fitur aplikasi",
+                          "name":  "Visitor Anonim",
+                          "id":  "fb-1795506284621",
+                          "reviewed":  false,
+                          "date":  "2026-11-24"
+                      },
+                      {
+                          "email":  "visitor@test.com",
+                          "message":  "Aplikasi Kamaya sangat cantik dan responsif!",
+                          "category":  "Fitur aplikasi",
+                          "name":  "Visitor Anonim",
+                          "id":  "fb-1794984790630",
+                          "reviewed":  false,
+                          "date":  "2026-11-18"
+                      },
+                      {
+                          "email":  "visitor@test.com",
+                          "message":  "Aplikasi Kamaya sangat cantik dan responsif!",
+                          "category":  "Fitur aplikasi",
+                          "name":  "Visitor Anonim",
+                          "id":  "fb-1794984076748",
+                          "reviewed":  false,
+                          "date":  "2026-11-18"
+                      },
+                      {
+                          "email":  "visitor@test.com",
+                          "message":  "Aplikasi Kamaya sangat cantik dan responsif!",
+                          "category":  "Fitur aplikasi",
+                          "name":  "Visitor Anonim",
+                          "id":  "fb-1794983923155",
+                          "reviewed":  false,
+                          "date":  "2026-11-18"
+                      },
+                      {
+                          "email":  "visitor@test.com",
+                          "message":  "Aplikasi Kamaya sangat cantik dan responsif!",
+                          "category":  "Fitur aplikasi",
+                          "name":  "Visitor Anonim",
+                          "id":  "fb-1794983886113",
+                          "reviewed":  false,
+                          "date":  "2026-11-18"
+                      },
+                      {
+                          "email":  "visitor@test.com",
+                          "message":  "Aplikasi Kamaya sangat cantik dan responsif!",
+                          "category":  "Fitur aplikasi",
+                          "name":  "Visitor Anonim",
+                          "id":  "fb-1794983731483",
+                          "reviewed":  false,
+                          "date":  "2026-11-18"
+                      },
+                      {
+                          "email":  "visitor@test.com",
+                          "message":  "Aplikasi Kamaya sangat cantik dan responsif!",
+                          "category":  "Fitur aplikasi",
+                          "name":  "Visitor Anonim",
+                          "id":  "fb-1794982558232",
+                          "reviewed":  false,
+                          "date":  "2026-11-18"
+                      },
+                      {
+                          "email":  "visitor@test.com",
+                          "message":  "Aplikasi Kamaya sangat cantik dan responsif!",
+                          "category":  "Fitur aplikasi",
+                          "name":  "Visitor Anonim",
+                          "id":  "fb-1794665401020",
+                          "reviewed":  false,
+                          "date":  "2026-11-14"
+                      },
+                      {
+                          "email":  "visitor@test.com",
+                          "message":  "Aplikasi Kamaya sangat cantik dan responsif!",
+                          "category":  "Fitur aplikasi",
+                          "name":  "Visitor Anonim",
+                          "id":  "fb-1794664650933",
+                          "reviewed":  false,
+                          "date":  "2026-11-14"
+                      },
+                      {
+                          "email":  "visitor@test.com",
+                          "message":  "Aplikasi Kamaya sangat cantik dan responsif!",
+                          "category":  "Fitur aplikasi",
+                          "name":  "Visitor Anonim",
+                          "id":  "fb-1794664416084",
+                          "reviewed":  false,
+                          "date":  "2026-11-14"
+                      }
+                  ],
+    "muas":  [
+                 {
+                     "id":  "mua-1",
+                     "name":  "Alya Beauty Touch",
+                     "category":  "Freelance MUA",
+                     "isBudgetFriendly":  true,
+                     "rating":  4.9,
+                     "reviews":  142,
+                     "location":  "Jakarta Selatan \u0026 Sekitarnya",
+                     "priceRange":  "Rp 180.000 - Rp 350.000",
+                     "minPrice":  180000,
+                     "avatar":  "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#WisudaHits",
+                                            "#NaturalGlow",
+                                            "#RamahMahasiswa",
+                                            "#JakartaSelatan"
+                                        ],
+                     "bio":  "MUA freelance spesialis soft glam dan wisuda natural fresh. Siap home service dengan protokol kebersihan lengkap dan produk original terpercaya.",
+                     "phone":  "6281234567890",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Paket Wisuda/Kondangan Standard",
+                                          "price":  "Rp 180.000",
+                                          "detail":  "Makeup flawless tahan 8 jam + Soft lashes + Lip touch-up pod"
+                                      },
+                                      {
+                                          "name":  "Paket Wisuda + Hijab/Hairdo Do",
+                                          "price":  "Rp 250.000",
+                                          "detail":  "Makeup full glow + Styling hijab modern/sanggul simpel"
+                                      },
+                                      {
+                                          "name":  "Paket Prewedding / Lamaran",
+                                          "price":  "Rp 350.000",
+                                          "detail":  "HD Complexion + Retouch standby 2 jam + Free softlens normal"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-2",
+                     "name":  "Nabila Makeup Art",
+                     "category":  "Mahasiswi \u0026 Content Creator MUA",
+                     "isBudgetFriendly":  true,
+                     "rating":  4.8,
+                     "reviews":  98,
+                     "location":  "Depok \u0026 Jakarta Timur",
+                     "priceRange":  "Rp 150.000 - Rp 275.000",
+                     "minPrice":  150000,
+                     "avatar":  "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#KoreanLook",
+                                            "#GlassSkin",
+                                            "#HargaKantongPelajar",
+                                            "#Depok"
+                                        ],
+                     "bio":  "Pecinta tren makeup Korea yang disesuaikan dengan fitur wajah Asia. Hasil riasan ringan, tidak dempul, dan sangat tahan minyak.",
+                     "phone":  "6282234567891",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Pelajar / Mahasiswa Glam",
+                                          "price":  "Rp 150.000",
+                                          "detail":  "Cukup tunjukkan kartu mahasiswa, makeup fresh dewy + bulu mata natural"
+                                      },
+                                      {
+                                          "name":  "Wisuda Duo (2 Orang)",
+                                          "price":  "Rp 280.000",
+                                          "detail":  "Hemat bareng bestie! Termasuk gratis sewa aksesoris hijab"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-3",
+                     "name":  "Clara Viona Studio",
+                     "category":  "Certified Semi-Pro MUA",
+                     "isBudgetFriendly":  false,
+                     "rating":  5,
+                     "reviews":  210,
+                     "location":  "Bandung Kota \u0026 Cimahi",
+                     "priceRange":  "Rp 350.000 - Rp 650.000",
+                     "minPrice":  350000,
+                     "avatar":  "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#BoldLipQueen",
+                                            "#EditorialKebaya",
+                                            "#HighEndProducts",
+                                            "#Bandung"
+                                        ],
+                     "bio":  "Lulusan sekolah tata rias profesional. Ahli dalam meracik foundation tahan 16 jam untuk kebaya malam, pesta pernikahan, dan photo-session indoor/outdoor.",
+                     "phone":  "6283345678922",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Graduation Masterpiece",
+                                          "price":  "Rp 350.000",
+                                          "detail":  "Full high-end makeup (MAC, Shu Uemura, Huda) + Luxury lashes"
+                                      },
+                                      {
+                                          "name":  "Engagement / Lamaran Royal",
+                                          "price":  "Rp 600.000",
+                                          "detail":  "Includes hair styling, body shimmer, retouch 1x, free travel fee radius 10km"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-4",
+                     "name":  "Dinda Salsabila Glam",
+                     "category":  "Freelance Hijab Stylist \u0026 MUA",
+                     "isBudgetFriendly":  true,
+                     "rating":  4.9,
+                     "reviews":  86,
+                     "location":  "Yogyakarta (Sleman \u0026 Kota)",
+                     "priceRange":  "Rp 175.000 - Rp 300.000",
+                     "minPrice":  175000,
+                     "avatar":  "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#HijabDoModern",
+                                            "#SundaSigerLook",
+                                            "#JogjaMUA",
+                                            "#Yogyakarta"
+                                        ],
+                     "bio":  "Pilihan favorit mahasiswi UGM, UNY, dan UII untuk wisuda. Piawai menyelaraskan warna hijab lilit dengan lekuk kebaya modern.",
+                     "phone":  "6285234567893",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Paket Cantik Mahasiswi",
+                                          "price":  "Rp 175.000",
+                                          "detail":  "Makeup tahan badai + Free softlens brown/grey natural"
+                                      },
+                                      {
+                                          "name":  "Paket Komplit Hijab Do",
+                                          "price":  "Rp 240.000",
+                                          "detail":  "Makeup wisuda + Kreasi hijab pesta kekinian (termasuk jarum \u0026 aksesoris)"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-5",
+                     "name":  "Rania Maharani Wedding Art",
+                     "category":  "Senior Makeup Artist",
+                     "isBudgetFriendly":  false,
+                     "rating":  4.9,
+                     "reviews":  310,
+                     "location":  "Surabaya \u0026 Sidoarjo",
+                     "priceRange":  "Rp 450.000 - Rp 900.000",
+                     "minPrice":  450000,
+                     "avatar":  "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#ModernBride",
+                                            "#FlawlessFilter",
+                                            "#PaesModern",
+                                            "#Surabaya"
+                                        ],
+                     "bio":  "Berpengalaman lebih dari 7 tahun mendandani pengantin dan wisudawati terkemuka. Hasil riasan sehalus filter kamera tanpa terlihat berat.",
+                     "phone":  "6287734567894",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Premium Graduation",
+                                          "price":  "Rp 450.000",
+                                          "detail":  "Airbrush complexion + Luxury lashes + Hair/hijab styling"
+                                      },
+                                      {
+                                          "name":  "Lamaran \u0026 Bridesmaid VIP",
+                                          "price":  "Rp 750.000",
+                                          "detail":  "Private makeup session dengan asisten + standby retouch"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-6",
+                     "name":  "Siti Rahma Beauty",
+                     "category":  "Mahasiswi IPB \u0026 Freelance MUA",
+                     "isBudgetFriendly":  true,
+                     "rating":  4.8,
+                     "reviews":  74,
+                     "location":  "Bogor (Dramaga \u0026 Kota)",
+                     "priceRange":  "Rp 160.000 - Rp 290.000",
+                     "minPrice":  160000,
+                     "avatar":  "https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#WisudaIPB",
+                                            "#NaturalFresh",
+                                            "#RamahKantong",
+                                            "#Bogor"
+                                        ],
+                     "bio":  "Spesialis riasan wajah segar dan tahan seharian untuk wisudawati dan acara keluarga. Produk ringan ramah kulit sensitif.",
+                     "phone":  "6281311223344",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Paket Wisuda Sahabat",
+                                          "price":  "Rp 160.000",
+                                          "detail":  "Makeup glowing natural + bulu mata ringan + touch up kit"
+                                      },
+                                      {
+                                          "name":  "Paket Wisuda + Hijab Do",
+                                          "price":  "Rp 230.000",
+                                          "detail":  "Full makeup + kustom kreasi hijab pesta modern"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-7",
+                     "name":  "Putri Ayu Glamour",
+                     "category":  "Freelance MUA",
+                     "isBudgetFriendly":  true,
+                     "rating":  4.9,
+                     "reviews":  112,
+                     "location":  "Tangerang Selatan (BSD \u0026 Bintaro)",
+                     "priceRange":  "Rp 200.000 - Rp 380.000",
+                     "minPrice":  200000,
+                     "avatar":  "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#SoftGlamBSD",
+                                            "#PinkishLook",
+                                            "#HomeService",
+                                            "#Tangsel"
+                                        ],
+                     "bio":  "Penyedia jasa tata rias home service di area BSD, Serpong, dan Bintaro. Ahli dalam merias look pinkish romantic yang serasi dengan kebaya pastel.",
+                     "phone":  "6281322334455",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Soft Glam Graduation",
+                                          "price":  "Rp 200.000",
+                                          "detail":  "Dewy look, bulu mata 3D natural, lip tint ombre"
+                                      },
+                                      {
+                                          "name":  "Engagement / Lamaran Look",
+                                          "price":  "Rp 350.000",
+                                          "detail":  "HD complexion, hairdo/hijab do modern, standby retouch"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-8",
+                     "name":  "Tiara Adinda Look",
+                     "category":  "Semi-Pro Makeup Artist",
+                     "isBudgetFriendly":  true,
+                     "rating":  4.9,
+                     "reviews":  160,
+                     "location":  "Jakarta Pusat (Menteng \u0026 Salemba)",
+                     "priceRange":  "Rp 250.000 - Rp 450.000",
+                     "minPrice":  250000,
+                     "avatar":  "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#EditorialLook",
+                                            "#WisudaUI",
+                                            "#FlawlessSkin",
+                                            "#JakartaPusat"
+                                        ],
+                     "bio":  "Spesialis riasan editorial dan wisuda perguruan tinggi ternama. Tampilan mata berdimensi tajam dengan complexion sehalus sutra.",
+                     "phone":  "6281333445566",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Paket Wisuda Flawless HD",
+                                          "price":  "Rp 250.000",
+                                          "detail":  "Foundation tahan keringat + bulu mata artisan + lip velvet"
+                                      },
+                                      {
+                                          "name":  "Paket Photoshoot \u0026 Event",
+                                          "price":  "Rp 400.000",
+                                          "detail":  "Studio lighting complexion + hairdo modern"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-9",
+                     "name":  "Mega Maharani Art",
+                     "category":  "Mahasiswi UNS \u0026 Freelance",
+                     "isBudgetFriendly":  true,
+                     "rating":  4.8,
+                     "reviews":  65,
+                     "location":  "Solo / Surakarta (Kentingan \u0026 Manahan)",
+                     "priceRange":  "Rp 140.000 - Rp 260.000",
+                     "minPrice":  140000,
+                     "avatar":  "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#WisudaUNS",
+                                            "#SoloMUA",
+                                            "#HematMahasiswa",
+                                            "#Surakarta"
+                                        ],
+                     "bio":  "Tarif super ramah di kantong mahasiswa! Piawai merias wisudawati UNS, UMS, dan ISI dengan look natural dewy tanpa \u0027dempul\u0027.",
+                     "phone":  "6281344556677",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Paket Mahasiswi Solo",
+                                          "price":  "Rp 140.000",
+                                          "detail":  "Makeup wisuda fresh + bulu mata natural lentik"
+                                      },
+                                      {
+                                          "name":  "Paket Wisuda + Hijab Kreasi",
+                                          "price":  "Rp 195.000",
+                                          "detail":  "Makeup tahan 10 jam + styling hijab wisuda"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-10",
+                     "name":  "Anisa Zahra Studio",
+                     "category":  "Freelance MUA",
+                     "isBudgetFriendly":  true,
+                     "rating":  4.9,
+                     "reviews":  89,
+                     "location":  "Semarang (Tembalang \u0026 Peleburan)",
+                     "priceRange":  "Rp 150.000 - Rp 280.000",
+                     "minPrice":  150000,
+                     "avatar":  "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#WisudaUndip",
+                                            "#SemarangMUA",
+                                            "#SoftGlam",
+                                            "#Semarang"
+                                        ],
+                     "bio":  "Favorit mahasiswi Undip, Unnes, dan Dian Nuswantoro. Tampilan riasan peach glow yang cerah di bawah terik cuaca Semarang.",
+                     "phone":  "6281355667788",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Paket Wisuda Segar",
+                                          "price":  "Rp 150.000",
+                                          "detail":  "Makeup tahan minyak + softlens normal + lip tint"
+                                      },
+                                      {
+                                          "name":  "Paket Wisuda Duo Hemat",
+                                          "price":  "Rp 270.000",
+                                          "detail":  "Harga 2 orang lebih hemat! Gratis sewa aksesoris"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-11",
+                     "name":  "Kadek Dewantari Beauty",
+                     "category":  "Professional Bali MUA",
+                     "isBudgetFriendly":  true,
+                     "rating":  5,
+                     "reviews":  135,
+                     "location":  "Denpasar \u0026 Badung (Bali)",
+                     "priceRange":  "Rp 220.000 - Rp 420.000",
+                     "minPrice":  220000,
+                     "avatar":  "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#BaliModern",
+                                            "#KebayaBali",
+                                            "#WisudaUdayana",
+                                            "#Bali"
+                                        ],
+                     "bio":  "Spesialis riasan adat Bali modern, wisuda Udayana, dan kondangan. Piawai memadukan riasan mata tajam dengan semanggi emas.",
+                     "phone":  "6281366778899",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Paket Wisuda \u0026 Pesta Bali",
+                                          "price":  "Rp 220.000",
+                                          "detail":  "Makeup full glow tahan iklim pantai + hairdo cepol modern"
+                                      },
+                                      {
+                                          "name":  "Paket Rias Adat Sanggul",
+                                          "price":  "Rp 380.000",
+                                          "detail":  "Lengkap pasang bunga kamboja/emas + tata rambut adat"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-12",
+                     "name":  "Fitri Anggraini Makeup",
+                     "category":  "Mahasiswi UB \u0026 MUA",
+                     "isBudgetFriendly":  true,
+                     "rating":  4.8,
+                     "reviews":  79,
+                     "location":  "Malang Kota \u0026 Batu",
+                     "priceRange":  "Rp 135.000 - Rp 250.000",
+                     "minPrice":  135000,
+                     "avatar":  "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#WisudaUB",
+                                            "#WisudaUM",
+                                            "#PelajarHemat",
+                                            "#Malang"
+                                        ],
+                     "bio":  "Pilihan paling hemat di kota apel Malang! Tampilan riasan rosy peach yang lembut, sangat serasi untuk kebaya modern wisuda.",
+                     "phone":  "6281377889900",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Paket Mahasiswi Malang",
+                                          "price":  "Rp 135.000",
+                                          "detail":  "Makeup wisuda flawless natural + bulu mata halus"
+                                      },
+                                      {
+                                          "name":  "Paket Wisuda + Hijab Styling",
+                                          "price":  "Rp 190.000",
+                                          "detail":  "Makeup tahan seharian + kreasi hijab wisuda modern"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-13",
+                     "name":  "Zahra Syar\u0027i Hijab \u0026 Makeup",
+                     "category":  "Hijab Stylist \u0026 MUA",
+                     "isBudgetFriendly":  true,
+                     "rating":  4.9,
+                     "reviews":  94,
+                     "location":  "Jakarta Timur (Rawamangun \u0026 Duren Sawit)",
+                     "priceRange":  "Rp 170.000 - Rp 320.000",
+                     "minPrice":  170000,
+                     "avatar":  "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#Syar\u0027iLook",
+                                            "#TanpaCukurAlis",
+                                            "#JakartaTimur",
+                                            "#NaturalGlow"
+                                        ],
+                     "bio":  "Spesialis tata rias syar\u0027i tanpa cukur alis dengan teknik blocking alis modern. Menjaga aurat tetap rapi dan bersahaja namun tetap memikat.",
+                     "phone":  "6281388990011",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Paket Syar\u0027i Fresh Natural",
+                                          "price":  "Rp 170.000",
+                                          "detail":  "Alis tanpa dicukur + foundation dewy + soft lashes syar\u0027i"
+                                      },
+                                      {
+                                          "name":  "Paket Syar\u0027i + Styling Khimar",
+                                          "price":  "Rp 240.000",
+                                          "detail":  "Makeup full glow + styling pashmina/khimar pesta"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-14",
+                     "name":  "Gita Arisanti Studio",
+                     "category":  "Freelance MUA",
+                     "isBudgetFriendly":  true,
+                     "rating":  4.9,
+                     "reviews":  104,
+                     "location":  "Bekasi (Barat \u0026 Summarecon)",
+                     "priceRange":  "Rp 190.000 - Rp 360.000",
+                     "minPrice":  190000,
+                     "avatar":  "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#BekasiMUA",
+                                            "#GlassSkin",
+                                            "#WisudaHits",
+                                            "#Bekasi"
+                                        ],
+                     "bio":  "Jasa rias panggilan terpercaya di area Bekasi dan sekitarnya. Spesialis tampilan glass skin yang awet dan anti luntur di cuaca panas.",
+                     "phone":  "6281399001122",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Paket Wisuda Bekasi Fresh",
+                                          "price":  "Rp 190.000",
+                                          "detail":  "Kompleksi tahan 12 jam, bulu mata 3D, ombre lip"
+                                      },
+                                      {
+                                          "name":  "Paket Lamaran / Tunangan",
+                                          "price":  "Rp 320.000",
+                                          "detail":  "Riasan wajah HD + hairdo/hijab do + free sewa headpiece"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-15",
+                     "name":  "Fadillah Wedding \u0026 Glam",
+                     "category":  "Senior Makeup Artist",
+                     "isBudgetFriendly":  false,
+                     "rating":  5,
+                     "reviews":  185,
+                     "location":  "Makassar Kota \u0026 Gowa",
+                     "priceRange":  "Rp 250.000 - Rp 500.000",
+                     "minPrice":  250000,
+                     "avatar":  "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#MakassarMUA",
+                                            "#BajuBodoModern",
+                                            "#WisudaUnhas",
+                                            "#Makassar"
+                                        ],
+                     "bio":  "Ahli tata rias busana adat Bugis-Makassar modern dan kebaya wisuda. Hasil riasan tegas berkarakter dengan warna bibir bold elegan.",
+                     "phone":  "6281400112233",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Paket Wisuda Makassar",
+                                          "price":  "Rp 250.000",
+                                          "detail":  "Makeup HD tahan keringat + bulu mata luxury + hijab styling"
+                                      },
+                                      {
+                                          "name":  "Paket Baju Bodo / Adat",
+                                          "price":  "Rp 450.000",
+                                          "detail":  "Rias adat Bugis modern + pemasangan bando/perhiasan"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-16",
+                     "name":  "Grace Natalia Beauty",
+                     "category":  "Certified Freelance MUA",
+                     "isBudgetFriendly":  true,
+                     "rating":  4.9,
+                     "reviews":  118,
+                     "location":  "Medan Kota \u0026 Deli Serdang",
+                     "priceRange":  "Rp 200.000 - Rp 400.000",
+                     "minPrice":  200000,
+                     "avatar":  "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#MedanMUA",
+                                            "#SoftGlam",
+                                            "#WisudaUSU",
+                                            "#Medan"
+                                        ],
+                     "bio":  "Pilihan wisudawati USU dan Unimed. Terampil memadukan warna lipstik rosewood dengan kebaya songket khas Sumatera Utara.",
+                     "phone":  "6281411223344",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Paket Wisuda Medan Glam",
+                                          "price":  "Rp 200.000",
+                                          "detail":  "Makeup flawless HD + bulu mata lentik 3D + lip gloss"
+                                      },
+                                      {
+                                          "name":  "Paket Pesta \u0026 Kondangan",
+                                          "price":  "Rp 320.000",
+                                          "detail":  "Makeup tahan 12 jam + hairdo sasak modern / sanggul simpel"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-17",
+                     "name":  "Maya Kartika Paes",
+                     "category":  "Traditional \u0026 Modern Specialist",
+                     "isBudgetFriendly":  false,
+                     "rating":  5,
+                     "reviews":  240,
+                     "location":  "Yogyakarta (Bantul \u0026 Kota)",
+                     "priceRange":  "Rp 280.000 - Rp 550.000",
+                     "minPrice":  280000,
+                     "avatar":  "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#PaesJawa",
+                                            "#SundaSiger",
+                                            "#AdatModern",
+                                            "#Yogyakarta"
+                                        ],
+                     "bio":  "Pakar tata rias adat tradisional Jawa dan Sunda modern. Menghadirkan kesakralan sanggul dan cunduk mentul dengan polesan wajah kekinian.",
+                     "phone":  "6281422334455",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Paket Wisuda Klasik Keraton",
+                                          "price":  "Rp 280.000",
+                                          "detail":  "Makeup anggun tahan seharian + sanggul modern Jawa"
+                                      },
+                                      {
+                                          "name":  "Paket Lamaran Tradisional",
+                                          "price":  "Rp 480.000",
+                                          "detail":  "Lengkap pasang ronce melati segar + paes/siger modern"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-18",
+                     "name":  "Bella Safitri Makeup",
+                     "category":  "Korean Dewy Specialist",
+                     "isBudgetFriendly":  true,
+                     "rating":  4.8,
+                     "reviews":  92,
+                     "location":  "Bandung Utara (Dago \u0026 Setiabudi)",
+                     "priceRange":  "Rp 165.000 - Rp 310.000",
+                     "minPrice":  165000,
+                     "avatar":  "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#DewyGlassSkin",
+                                            "#WisudaUPI",
+                                            "#WisudaITB",
+                                            "#Bandung"
+                                        ],
+                     "bio":  "Favorit mahasiswi ITB, UPI, dan Unpad. Riasan dewy natural khas Korea yang membuat wajah tampak 5 tahun lebih muda dan glowing.",
+                     "phone":  "6281433445566",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Paket Korean Glass Skin",
+                                          "price":  "Rp 165.000",
+                                          "detail":  "Kulit glowing sehat + bulu mata mata kucing halus + lip gloss"
+                                      },
+                                      {
+                                          "name":  "Paket Wisuda + Hair Styling",
+                                          "price":  "Rp 250.000",
+                                          "detail":  "Makeup full dewy + styling curly/wavy lembut"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-19",
+                     "name":  "Dwi Lestari Art",
+                     "category":  "Mahasiswi UNAIR \u0026 MUA",
+                     "isBudgetFriendly":  true,
+                     "rating":  4.9,
+                     "reviews":  84,
+                     "location":  "Surabaya Timur (Gubeng \u0026 Rungkut)",
+                     "priceRange":  "Rp 150.000 - Rp 270.000",
+                     "minPrice":  150000,
+                     "avatar":  "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#WisudaUNAIR",
+                                            "#WisudaITS",
+                                            "#SurabayaMUA",
+                                            "#Surabaya"
+                                        ],
+                     "bio":  "Penyedia jasa makeup wisuda ramah kantong mahasiswa Surabaya. Tampilan riasan matte-velvet yang tahan badai dan terik matahari.",
+                     "phone":  "6281444556677",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Paket Mahasiswi Surabaya",
+                                          "price":  "Rp 150.000",
+                                          "detail":  "Matte flawless makeup + bulu mata + free lip retouch pod"
+                                      },
+                                      {
+                                          "name":  "Paket Wisuda Duo",
+                                          "price":  "Rp 270.000",
+                                          "detail":  "Pesan berdua bareng teman jauh lebih hemat!"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-20",
+                     "name":  "Shavira Aurelia Glam",
+                     "category":  "Professional Freelance",
+                     "isBudgetFriendly":  true,
+                     "rating":  5,
+                     "reviews":  146,
+                     "location":  "Jakarta Barat (Puri Indah \u0026 Kebon Jeruk)",
+                     "priceRange":  "Rp 220.000 - Rp 420.000",
+                     "minPrice":  220000,
+                     "avatar":  "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#JakartaBarat",
+                                            "#SmokeyGlam",
+                                            "#SoftPinkExpert",
+                                            "#WisudaBinus"
+                                        ],
+                     "bio":  "Ahli riasan Soft Pink dan Smokey Glam untuk wisudawati Binus, Trisakti, dan Untar. Menggunakan produk premium higienis.",
+                     "phone":  "6281455667788",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Paket Wisuda Glamour",
+                                          "price":  "Rp 220.000",
+                                          "detail":  "HD complexion + soft contour + lip matte tahan 12 jam"
+                                      },
+                                      {
+                                          "name":  "Paket Wisuda + Hair Styling",
+                                          "price":  "Rp 320.000",
+                                          "detail":  "Makeup artistik + styling sanggul modern/half-updo"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-21",
+                     "name":  "Larasati Traditional Art",
+                     "category":  "Sanggul \u0026 Kebaya Expert",
+                     "isBudgetFriendly":  true,
+                     "rating":  4.9,
+                     "reviews":  98,
+                     "location":  "Solo (Laweyan \u0026 Pasarkliwon)",
+                     "priceRange":  "Rp 180.000 - Rp 350.000",
+                     "minPrice":  180000,
+                     "avatar":  "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#SanggulKlasik",
+                                            "#KebayaSolo",
+                                            "#BatikSogan",
+                                            "#Surakarta"
+                                        ],
+                     "bio":  "Memadukan pakem sanggul putri keraton Surakarta dengan riasan modern. Sangat pas dipadukan dengan kebaya kutubaru dan kain batik sogan.",
+                     "phone":  "6281466778899",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Paket Rias Sanggul Solo",
+                                          "price":  "Rp 180.000",
+                                          "detail":  "Makeup natural ayu + sanggul trap Solo modern"
+                                      },
+                                      {
+                                          "name":  "Paket Lengkap Aksesoris",
+                                          "price":  "Rp 270.000",
+                                          "detail":  "Termasuk cunduk mentul, bros dada kutubaru, dan sewa jarik"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-22",
+                     "name":  "Nurfadila Hijab MUA",
+                     "category":  "Mahasiswi UI \u0026 MUA",
+                     "isBudgetFriendly":  true,
+                     "rating":  4.8,
+                     "reviews":  82,
+                     "location":  "Depok (Kukusan \u0026 Margonda)",
+                     "priceRange":  "Rp 140.000 - Rp 250.000",
+                     "minPrice":  140000,
+                     "avatar":  "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#WisudaUI",
+                                            "#WisudaGunadarma",
+                                            "#MahasiswiHemat",
+                                            "#Depok"
+                                        ],
+                     "bio":  "Pilihan utama anak kostan Depok untuk wisuda UI dan Gunadarma. Harga super bersahabat dengan hasil riasan flawless tahan keringat.",
+                     "phone":  "6281477889900",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Paket Mahasiswi Depok",
+                                          "price":  "Rp 140.000",
+                                          "detail":  "Makeup fresh graduation + bulu mata + free retouch sponge"
+                                      },
+                                      {
+                                          "name":  "Paket Komplit Hijab Do",
+                                          "price":  "Rp 190.000",
+                                          "detail":  "Makeup full glow + styling pashmina lilit pesta"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-23",
+                     "name":  "Vanya Aurel Studio",
+                     "category":  "Freelance MUA",
+                     "isBudgetFriendly":  true,
+                     "rating":  4.9,
+                     "reviews":  105,
+                     "location":  "Tangerang (Karawaci \u0026 Cikokol)",
+                     "priceRange":  "Rp 180.000 - Rp 340.000",
+                     "minPrice":  180000,
+                     "avatar":  "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#WisudaUPH",
+                                            "#GlassSkin",
+                                            "#TangerangMUA",
+                                            "#Tangerang"
+                                        ],
+                     "bio":  "Spesialis tampilan Glass Skin dan Pinkish Glow yang memantulkan cahaya indah di foto studio indoor maupun outdoor.",
+                     "phone":  "6281488990011",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Paket Wisuda Fresh Glow",
+                                          "price":  "Rp 180.000",
+                                          "detail":  "Airy foundation + bulu mata lentik Korea + lip tint glossy"
+                                      },
+                                      {
+                                          "name":  "Paket Wisuda + Hair/Hijab",
+                                          "price":  "Rp 260.000",
+                                          "detail":  "Riasan lengkap + styling rambut bergelombang modern"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-24",
+                     "name":  "Devi Anggraeni Glam",
+                     "category":  "Freelance MUA Pelajar",
+                     "isBudgetFriendly":  true,
+                     "rating":  4.8,
+                     "reviews":  70,
+                     "location":  "Semarang Barat \u0026 Ngaliyan",
+                     "priceRange":  "Rp 145.000 - Rp 260.000",
+                     "minPrice":  145000,
+                     "avatar":  "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#SemarangHemat",
+                                            "#WisudaUINWalasongo",
+                                            "#FreshLook",
+                                            "#Semarang"
+                                        ],
+                     "bio":  "Jasa makeup terjangkau untuk wisudawati dan pelajar di Semarang Barat. Hasil riasan halus dan anti-crack.",
+                     "phone":  "6281499001122",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Paket Wisuda Santai",
+                                          "price":  "Rp 145.000",
+                                          "detail":  "Makeup natural + bulu mata ringan + soft blush"
+                                      },
+                                      {
+                                          "name":  "Paket Wisuda Duo Sahabat",
+                                          "price":  "Rp 260.000",
+                                          "detail":  "Lebih hemat untuk booking 2 orang sekaligus"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-25",
+                     "name":  "Nirmala Beauty Bar",
+                     "category":  "Senior Event MUA",
+                     "isBudgetFriendly":  false,
+                     "rating":  5,
+                     "reviews":  178,
+                     "location":  "Denpasar Selatan \u0026 Kuta (Bali)",
+                     "priceRange":  "Rp 300.000 - Rp 600.000",
+                     "minPrice":  300000,
+                     "avatar":  "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#SunsetGlam",
+                                            "#BridesmaidBali",
+                                            "#HighEndBali",
+                                            "#Bali"
+                                        ],
+                     "bio":  "Melayani riasan bridesmaid, wisuda internasional, dan resepsi pesta di Bali. Kompleksi riasan tahan air laut dan cuaca tropis.",
+                     "phone":  "6281500112233",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Bridesmaid \u0026 Graduation VIP",
+                                          "price":  "Rp 300.000",
+                                          "detail":  "Airbrush complexion + luxury lashes + body glow"
+                                      },
+                                      {
+                                          "name":  "Prewedding Beach Session",
+                                          "price":  "Rp 550.000",
+                                          "detail":  "Waterproof makeup + 2x retouch di lokasi pantai"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-26",
+                     "name":  "Rizka Amelia Makeup",
+                     "category":  "Freelance MUA",
+                     "isBudgetFriendly":  true,
+                     "rating":  4.9,
+                     "reviews":  95,
+                     "location":  "Bogor (Pajajaran \u0026 Baranangsiang)",
+                     "priceRange":  "Rp 175.000 - Rp 320.000",
+                     "minPrice":  175000,
+                     "avatar":  "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#BogorMUA",
+                                            "#PeachyLook",
+                                            "#HijabDoPesta",
+                                            "#Bogor"
+                                        ],
+                     "bio":  "Ahli dalam memadukan rona peach dan warm terracotta yang manis untuk kebaya brokat modern. Home service area Bogor Kota.",
+                     "phone":  "6281511223344",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Paket Peachy Graduation",
+                                          "price":  "Rp 175.000",
+                                          "detail":  "Makeup peach glow + bulu mata premium + lip balm tint"
+                                      },
+                                      {
+                                          "name":  "Paket Wisuda + Hijab Satin",
+                                          "price":  "Rp 245.000",
+                                          "detail":  "Makeup HD + styling hijab satin/silk pesta modern"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-27",
+                     "name":  "Indah Permata Studio",
+                     "category":  "Mahasiswi Unjani \u0026 MUA",
+                     "isBudgetFriendly":  true,
+                     "rating":  4.8,
+                     "reviews":  62,
+                     "location":  "Cimahi \u0026 Padalarang",
+                     "priceRange":  "Rp 150.000 - Rp 280.000",
+                     "minPrice":  150000,
+                     "avatar":  "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#CimahiMUA",
+                                            "#SoftContour",
+                                            "#RamahMahasiswa",
+                                            "#Cimahi"
+                                        ],
+                     "bio":  "Riasan wajah lembut dengan shadding hidung dan tulang pipi presisi alami. Sangat cocok untuk acara wisuda dan pemotretan ijazah.",
+                     "phone":  "6281522334455",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Paket Mahasiswi Cimahi",
+                                          "price":  "Rp 150.000",
+                                          "detail":  "Makeup flawless natural + bulu mata wispy"
+                                      },
+                                      {
+                                          "name":  "Paket Wisuda Lengkap Hijab",
+                                          "price":  "Rp 210.000",
+                                          "detail":  "Makeup awet 10 jam + styling hijab modern"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-28",
+                     "name":  "Amanda Pratiwi Look",
+                     "category":  "Semi-Pro MUA",
+                     "isBudgetFriendly":  false,
+                     "rating":  5,
+                     "reviews":  194,
+                     "location":  "Jakarta Selatan (Tebet \u0026 Kuningan)",
+                     "priceRange":  "Rp 260.000 - Rp 480.000",
+                     "minPrice":  260000,
+                     "avatar":  "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#JakartaSelatan",
+                                            "#GlamourLook",
+                                            "#HighEndProducts",
+                                            "#WisudaUI"
+                                        ],
+                     "bio":  "Makeup artist berpengalaman dengan portofolio model kebaya editorial. Menggunakan foundation Estee Lauder dan NARS untuk daya tahan sempurna.",
+                     "phone":  "6281533445566",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Executive Graduation Look",
+                                          "price":  "Rp 260.000",
+                                          "detail":  "High-end products + eyelash 3D + free softlens"
+                                      },
+                                      {
+                                          "name":  "Engagement \u0026 Prewedding",
+                                          "price":  "Rp 450.000",
+                                          "detail":  "Complexion HD + hairdo/hijab styling + retouch standby"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-29",
+                     "name":  "Salsabila Hair \u0026 Face",
+                     "category":  "Mahasiswi Brawijaya \u0026 MUA",
+                     "isBudgetFriendly":  true,
+                     "rating":  4.9,
+                     "reviews":  88,
+                     "location":  "Malang (Suhat \u0026 Dinoyo)",
+                     "priceRange":  "Rp 130.000 - Rp 240.000",
+                     "minPrice":  130000,
+                     "avatar":  "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#WisudaBrawijaya",
+                                            "#MalangMUA",
+                                            "#SuperHemat",
+                                            "#Malang"
+                                        ],
+                     "bio":  "Pilihan nomor 1 mahasiswi Universitas Brawijaya \u0026 UIN Malang. Tampilan riasan dewy segar yang tahan berjam-jam di ruang wisuda.",
+                     "phone":  "6281544556677",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Paket Mahasiswi Suhat",
+                                          "price":  "Rp 130.000",
+                                          "detail":  "Makeup wisuda fresh + bulu mata + lip tint glossy"
+                                      },
+                                      {
+                                          "name":  "Paket Wisuda + Hijab/Hairdo",
+                                          "price":  "Rp 185.000",
+                                          "detail":  "Makeup awet seharian + styling hijab pashmina wisuda"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-30",
+                     "name":  "Aura Maharani Beauty",
+                     "category":  "Freelance Hijab Stylist \u0026 MUA",
+                     "isBudgetFriendly":  true,
+                     "rating":  4.9,
+                     "reviews":  110,
+                     "location":  "Bekasi Selatan (Galaxy \u0026 Pekayon)",
+                     "priceRange":  "Rp 185.000 - Rp 350.000",
+                     "minPrice":  185000,
+                     "avatar":  "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#BekasiSelatan",
+                                            "#SoftPinkLook",
+                                            "#HijabDoKekinian",
+                                            "#Bekasi"
+                                        ],
+                     "bio":  "Spesialis kreasi hijab pesta kekinian dipadu dengan riasan Soft Pink romantis. Sangat cocok disandingkan dengan kebaya brokat Kamaya.",
+                     "phone":  "6281555667788",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Paket Wisuda Soft Pink Look",
+                                          "price":  "Rp 185.000",
+                                          "detail":  "Makeup romantic glow + soft lashes + lipstick pinkish"
+                                      },
+                                      {
+                                          "name":  "Paket Wisuda + Hijab Pesta",
+                                          "price":  "Rp 250.000",
+                                          "detail":  "Makeup full glow + styling hijab modern bertabur mutiara"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-31",
+                     "name":  "Zaskia Glamour Studio",
+                     "category":  "Modern Glam \u0026 Bold Specialist",
+                     "isBudgetFriendly":  false,
+                     "rating":  4.95,
+                     "reviews":  142,
+                     "location":  "Jakarta Pusat (Menteng \u0026 Thamrin)",
+                     "priceRange":  "Rp 350.000 - Rp 750.000",
+                     "minPrice":  350000,
+                     "avatar":  "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#MentengGlam",
+                                            "#BoldSmokey",
+                                            "#HighEndMakeup",
+                                            "#JakartaPusat"
+                                        ],
+                     "bio":  "Studio rias spesialis Modern Glamour dan Bold Smokey eye look dengan complexion HD tahan hingga 16 jam. Sangat mewah bersanding dengan kebaya wisuda \u0026 gala dinner Kamaya.",
+                     "phone":  "6281122334455",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1516914943479-89db7d9ae7f2?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Paket Glamour Red Carpet",
+                                          "price":  "Rp 350.000",
+                                          "detail":  "Complexion HD full coverage, cut crease eyeshadow, kontur tegas \u0026 soft lipstick"
+                                      },
+                                      {
+                                          "name":  "Paket Gala Dinner + Hairdo",
+                                          "price":  "Rp 550.000",
+                                          "detail":  "Makeup bold glam tahan 16 jam, bulu mata 3D luxury \u0026 tatanan rambut modern glam"
+                                      },
+                                      {
+                                          "name":  "Paket VIP Wisuda \u0026 Kebaya",
+                                          "price":  "Rp 750.000",
+                                          "detail":  "Makeup HD eksklusif, touch-up kit, hairdo/hijab do couture \u0026 pasang kain kebaya"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-32",
+                     "name":  "Nirmala Tradisi \u0026 Paes",
+                     "category":  "Traditional Paes \u0026 Kebaya Adat",
+                     "isBudgetFriendly":  false,
+                     "rating":  4.98,
+                     "reviews":  168,
+                     "location":  "Yogyakarta \u0026 Solo (Kraton \u0026 Sleman)",
+                     "priceRange":  "Rp 400.000 - Rp 950.000",
+                     "minPrice":  400000,
+                     "avatar":  "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#PaesAgeng",
+                                            "#JogjaSoloTradisi",
+                                            "#KutubaruKlasik",
+                                            "#Yogyakarta"
+                                        ],
+                     "bio":  "Pelestari rias pengantin dan wisuda adat Jawa gaya Yogya dan Solo. Keahlian melukis paes pakem dan paes modifikasi selaras dengan kebaya kutubaru klasik Kamaya.",
+                     "phone":  "6281234998877",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Paket Wisuda Tradisional Modifikasi",
+                                          "price":  "Rp 400.000",
+                                          "detail":  "Riasan ayu jawa modifikasi halus + sanggul modern anggun + pasang jarik kebaya"
+                                      },
+                                      {
+                                          "name":  "Paket Paes Ageng \u0026 Cengkorongan",
+                                          "price":  "Rp 650.000",
+                                          "detail":  "Lukis paes pakem Yogya/Solo, cunduk mentul, ronce melati asli \u0026 sanggul klasik"
+                                      },
+                                      {
+                                          "name":  "Paket Adat Lengkap Mantu / Tunangan",
+                                          "price":  "Rp 950.000",
+                                          "detail":  "Tata rias paes komplit, busana pendamping, melati wangi segar \u0026 touch up kit"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-33",
+                     "name":  "Ranti Fresh Look",
+                     "category":  "Natural Glowing \u0026 Korean Look",
+                     "isBudgetFriendly":  true,
+                     "rating":  4.88,
+                     "reviews":  94,
+                     "location":  "Malang \u0026 Batu (Ijen \u0026 Dinoyo)",
+                     "priceRange":  "Rp 175.000 - Rp 320.000",
+                     "minPrice":  175000,
+                     "avatar":  "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#KoreanGlowMalang",
+                                            "#NaturalLook",
+                                            "#WisudaUBUM",
+                                            "#Malang"
+                                        ],
+                     "bio":  "Makeup artist favorit mahasiswi Malang untuk wisuda UB, UM, dan UMM. Fokus pada dewy skin, glass complexion, dan warna peach-coral yang membuat wajah tampak 5 tahun lebih muda.",
+                     "phone":  "6281398765432",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1509967419530-da38b4704bc6?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Paket Glass Skin Korean Glow",
+                                          "price":  "Rp 175.000",
+                                          "detail":  "Complexion dewy ringan anti cakey + ombre lip peach + bulu mata helai demi helai"
+                                      },
+                                      {
+                                          "name":  "Paket Wisuda Fresh + Hijab Simpel",
+                                          "price":  "Rp 230.000",
+                                          "detail":  "Dewy makeup fresh tahan seharian + styling hijab paris/pashmina clean look"
+                                      },
+                                      {
+                                          "name":  "Paket Wisuda Duo Sahabat (Hemat)",
+                                          "price":  "Rp 320.000",
+                                          "detail":  "Riasan untuk 2 orang sekaligus, bonus softlens \u0026 spons kecantikan eksklusif"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-34",
+                     "name":  "Dewi Siger Parahyangan",
+                     "category":  "Sunda Siger \u0026 Modern Hijab",
+                     "isBudgetFriendly":  false,
+                     "rating":  4.97,
+                     "reviews":  153,
+                     "location":  "Bandung \u0026 Sumedang (Dago \u0026 Setiabudi)",
+                     "priceRange":  "Rp 380.000 - Rp 850.000",
+                     "minPrice":  380000,
+                     "avatar":  "https://images.unsplash.com/photo-1509967419530-da38b4704bc6?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#SundaSigerBandung",
+                                            "#DagoBeauty",
+                                            "#KebayaParahyangan",
+                                            "#Bandung"
+                                        ],
+                     "bio":  "Ratu tata rias Sunda Siger Bandung. Mengharmonisasikan kemegahan mahkota siger perak/emas dengan riasan mata berbinar dan polesan bibir dusty pink yang selaras kebaya brokat Kamaya.",
+                     "phone":  "6282114567890",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Paket Sunda Modern Cantik",
+                                          "price":  "Rp 380.000",
+                                          "detail":  "Makeup wajah manglingi khas Parahyangan + styling hijab pashmina silk mutiara"
+                                      },
+                                      {
+                                          "name":  "Paket Siger Parahyangan Anggun",
+                                          "price":  "Rp 580.000",
+                                          "detail":  "Pemasangan mahkota Sunda Siger, kembang goyang 7 tangkai, ronce melati \u0026 riasan HD"
+                                      },
+                                      {
+                                          "name":  "Paket Akad \u0026 Resepsi Sunda Signature",
+                                          "price":  "Rp 850.000",
+                                          "detail":  "Full siger sunda premium, 2x ganti lipstik/touch-up, pasang sinjang \u0026 kebaya pengantin"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-35",
+                     "name":  "Bella Beauty Bar",
+                     "category":  "Soft Pink Glow \u0026 Flawless Matte",
+                     "isBudgetFriendly":  true,
+                     "rating":  4.91,
+                     "reviews":  122,
+                     "location":  "Surabaya (Pakuwon \u0026 Gubeng)",
+                     "priceRange":  "Rp 195.000 - Rp 390.000",
+                     "minPrice":  195000,
+                     "avatar":  "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#SurabayaBarat",
+                                            "#SoftPinkLook",
+                                            "#FlawlessMatte",
+                                            "#Surabaya"
+                                        ],
+                     "bio":  "Beauty bar dengan teknik complexion tahan panas Surabaya, anti luntur dan anti minyak. Menonjolkan rona pipi soft pink dan bibir glossy nude yang sangat serasi dengan warna kebaya Kamaya.",
+                     "phone":  "6281765432109",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Paket Flawless Matte Wisuda",
+                                          "price":  "Rp 195.000",
+                                          "detail":  "Pori-pori blur sempurna, makeup matte lembut anti kilap + soft eyelashes natural"
+                                      },
+                                      {
+                                          "name":  "Paket Soft Pink Glamour",
+                                          "price":  "Rp 275.000",
+                                          "detail":  "Makeup nuansa dusty pink \u0026 rose gold, eyeshadow shimmer + tatanan rambut modern wave"
+                                      },
+                                      {
+                                          "name":  "Paket Engagement \u0026 Prewedding Glow",
+                                          "price":  "Rp 390.000",
+                                          "detail":  "Complexion HD waterproof, contouring tirus, hair extension styling \u0026 setting spray 24h"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-36",
+                     "name":  "Tiara Ayu Wedding",
+                     "category":  "Bridal Specialist \u0026 Prewedding",
+                     "isBudgetFriendly":  false,
+                     "rating":  4.96,
+                     "reviews":  175,
+                     "location":  "Tangerang Selatan (Bintaro \u0026 BSD)",
+                     "priceRange":  "Rp 450.000 - Rp 1.200.000",
+                     "minPrice":  450000,
+                     "avatar":  "https://images.unsplash.com/photo-1502685104226-ee32379fefbe?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#BintaroBridal",
+                                            "#BSDCityMUA",
+                                            "#LuxuryKebaya",
+                                            "#Tangerang"
+                                        ],
+                     "bio":  "Spesialis bridal dan lamaran berkelas di wilayah Bintaro dan BSD. Berpengalaman menangani kebaya desainer ternama dengan riasan elegan, anggun, dan sentuhan kemewahan nan bersahaja.",
+                     "phone":  "6281288990011",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Paket Wisuda / Sangjit VIP",
+                                          "price":  "Rp 450.000",
+                                          "detail":  "High-end foundation import, bulu mata luxury artisan, hairdo sanggul modern klasik"
+                                      },
+                                      {
+                                          "name":  "Paket Lamaran \u0026 Tunangan Signature",
+                                          "price":  "Rp 750.000",
+                                          "detail":  "Makeup manglingi tahan seharian, retouch kit, tatanan hijab organza couture"
+                                      },
+                                      {
+                                          "name":  "Paket Royal Wedding Day",
+                                          "price":  "Rp 1.200.000",
+                                          "detail":  "Rias pengantin utama, 2x retouch tema resepsi, pasang veil \u0026 perhiasan mahkota"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-37",
+                     "name":  "Syafira Hijab Makeup",
+                     "category":  "Hijab Stylist \u0026 Syar\u0027i Modern",
+                     "isBudgetFriendly":  true,
+                     "rating":  4.89,
+                     "reviews":  104,
+                     "location":  "Bogor (Baranangsiang \u0026 Cibinong)",
+                     "priceRange":  "Rp 165.000 - Rp 295.000",
+                     "minPrice":  165000,
+                     "avatar":  "https://images.unsplash.com/photo-1567532939604-b6b5b0db2604?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#HijabSyariBogor",
+                                            "#RiasWisudaIPB",
+                                            "#AnggunSantun",
+                                            "#Bogor"
+                                        ],
+                     "bio":  "Menyediakan layanan rias syar\u0027i dan hijab do modern tanpa cukur alis, menggunakan kosmetik halal certified. Solusi sempurna bagi muslimah yang ingin tampil cantik mempesona dan tetap syar\u0027i.",
+                     "phone":  "6285712345678",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Paket Wisuda IPB Syar\u0027i Fresh",
+                                          "price":  "Rp 165.000",
+                                          "detail":  "Makeup halal non-cukur alis, soft natural glow, styling hijab menutup dada rapi"
+                                      },
+                                      {
+                                          "name":  "Paket Wisuda + Hijab Draping Mutiara",
+                                          "price":  "Rp 220.000",
+                                          "detail":  "Makeup tahan air mata, hijab draping gaya pashmina silk dengan taburan mutiara"
+                                      },
+                                      {
+                                          "name":  "Paket Tunangan Muslimah Anggun",
+                                          "price":  "Rp 295.000",
+                                          "detail":  "Riasan fresh romantic peach, aksesoris bando kristal mutiara \u0026 pasang selempang"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-38",
+                     "name":  "Kenes Rias Pengantin",
+                     "category":  "Klasik Solo Putri \u0026 Wisuda Anggun",
+                     "isBudgetFriendly":  true,
+                     "rating":  4.92,
+                     "reviews":  116,
+                     "location":  "Semarang \u0026 Ungaran (Simpang Lima \u0026 Tembalang)",
+                     "priceRange":  "Rp 180.000 - Rp 360.000",
+                     "minPrice":  180000,
+                     "avatar":  "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#SoloPutriSemarang",
+                                            "#WisudaUndip",
+                                            "#KenesBeauty",
+                                            "#Semarang"
+                                        ],
+                     "bio":  "Studio rias legendaris di Simpang Lima Semarang. Ahli dalam riasan Solo Putri, sanggul tekuk, dan kreasi kebaya wisuda Undip/Unnes dengan hasil akhir halus dan manglingi.",
+                     "phone":  "6282298761234",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Paket Wisuda Undip / Tembalang",
+                                          "price":  "Rp 180.000",
+                                          "detail":  "Makeup tahan seharian + tatanan sanggul cepol modern / jilbab wisuda rapi"
+                                      },
+                                      {
+                                          "name":  "Paket Solo Putri Modifikasi",
+                                          "price":  "Rp 275.000",
+                                          "detail":  "Riasan khas putri kraton, tata rambut sunggar/sanggul klasik + pasang jarik wiru"
+                                      },
+                                      {
+                                          "name":  "Paket Lamaran \u0026 Kebaya Kenes",
+                                          "price":  "Rp 360.000",
+                                          "detail":  "Makeup dewy glowing, softlens gratis, hairdo aksesoris bunga kamboja \u0026 melati"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-39",
+                     "name":  "Putri Dewata Glam",
+                     "category":  "Bali Modern \u0026 Payas Agung Modifikasi",
+                     "isBudgetFriendly":  false,
+                     "rating":  4.94,
+                     "reviews":  138,
+                     "location":  "Denpasar \u0026 Badung (Sanur \u0026 Kuta Bali)",
+                     "priceRange":  "Rp 320.000 - Rp 700.000",
+                     "minPrice":  320000,
+                     "avatar":  "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#PayasAgungBali",
+                                            "#SanurBeauty",
+                                            "#KebayaBaliModern",
+                                            "#Bali"
+                                        ],
+                     "bio":  "Menyatukan pesona magis riasan adat Bali dengan modern glamour. Sangat pas untuk upacara potong gigi, wisuda Udayana, hingga pemotretan kebaya Bali Kamaya di pesisir pantai.",
+                     "phone":  "6281933221100",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Paket Wisuda / Kartinian Bali Modern",
+                                          "price":  "Rp 320.000",
+                                          "detail":  "Makeup segar tahan iklim tropis Bali + sanggul pusung tagel modifikasi \u0026 bunga kamboja"
+                                      },
+                                      {
+                                          "name":  "Paket Payas Modifikasi Elegan",
+                                          "price":  "Rp 500.000",
+                                          "detail":  "Riasan mata eksotis bold, hiasan kepala mahkota emas Bali modifikasi \u0026 pasang kamen"
+                                      },
+                                      {
+                                          "name":  "Paket Prewedding Exotic Dewata",
+                                          "price":  "Rp 700.000",
+                                          "detail":  "2 look riasan (Beach Glam \u0026 Traditional Dewata), retouch di lokasi \u0026 pasang obi selendang"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "mua-40",
+                     "name":  "Kamaya Signature Beauty Art",
+                     "category":  "Master Artist \u0026 Haute Couture Kebaya",
+                     "isBudgetFriendly":  false,
+                     "rating":  5,
+                     "reviews":  210,
+                     "location":  "Jabodetabek \u0026 Bandung (Home Service \u0026 Studio)",
+                     "priceRange":  "Rp 500.000 - Rp 1.500.000",
+                     "minPrice":  500000,
+                     "avatar":  "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                     "specialityTags":  [
+                                            "#KamayaMasterArtist",
+                                            "#HauteCoutureBeauty",
+                                            "#HomeServiceVIP",
+                                            "#SignatureLook"
+                                        ],
+                     "bio":  "Tim master MUA in-house Kamaya. Dirancang khusus untuk memadukan setiap helai benang, payet brokat, dan warna kebaya Kamaya menjadi mahakarya visual paripurna bagi momen istimewa Anda.",
+                     "phone":  "6281198882026",
+                     "portfolios":  {
+                                        "bold":  "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "soft":  "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format\u0026fit=crop\u0026w=600\u0026q=80",
+                                        "tradisional":  "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format\u0026fit=crop\u0026w=600\u0026q=80"
+                                    },
+                     "packages":  [
+                                      {
+                                          "name":  "Paket Kamaya Signature Wisuda Haute",
+                                          "price":  "Rp 500.000",
+                                          "detail":  "Custom consultation warna kebaya Kamaya, airbrush complexion tahan 24 jam \u0026 luxury hair/hijab styling"
+                                      },
+                                      {
+                                          "name":  "Paket Kamaya Grand Engagement VIP",
+                                          "price":  "Rp 850.000",
+                                          "detail":  "Full haute beauty look, lipstik custom ombre, pasang aksesoris kristal \u0026 home service tanpa biaya transport"
+                                      },
+                                      {
+                                          "name":  "Paket The Royal Kamaya Bride Experience",
+                                          "price":  "Rp 1.500.000",
+                                          "detail":  "Master MUA dedicated full day, 3x retouch berganti busana kebaya, luxury beauty kit box \u0026 pendampingan tata busana"
+                                      }
+                                  ]
+                 }
+             ],
+    "products":  [
+                     {
+                         "id":  "mprod-1",
+                         "name":  "Kebaya Cape Brokat Modern Soft Pink",
+                         "category":  "kebaya",
+                         "categoryLabel":  "Kebaya Modern",
+                         "color":  "Dusty Pink",
+                         "colorFamily":  "softpink",
+                         "price":  285000,
+                         "originalPrice":  385000,
+                         "store":  "Kamaya Official Store",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "rating":  4.9,
+                         "soldCount":  "420+ Terjual",
+                         "img":  "assets/softpink-model-1.jpg",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=kebaya%20cape%20brokat%20dusty%20pink",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=kebaya%20cape%20brokat%20dusty%20pink",
+                         "desc":  "Aksen cape menjuntai lembut bertabur payet mutiara 3D dan brokat prancis premium. Sangat serasi untuk wisuda dan lamaran.",
+                         "materials":  "Brokat Prancis Halus \u0026 Furing Roberto Cavalli"
+                     },
+                     {
+                         "id":  "mprod-2",
+                         "name":  "Rok Lilit Satin Silk Champagne Mewah",
+                         "category":  "rok",
+                         "categoryLabel":  "Kain \u0026 Rok Pesta",
+                         "color":  "Champagne Gold",
+                         "colorFamily":  "champagne",
+                         "price":  145000,
+                         "originalPrice":  195000,
+                         "store":  "Silk \u0026 Satin Studio ID",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "rating":  4.9,
+                         "soldCount":  "680+ Terjual",
+                         "img":  "https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=rok%20lilit%20satin%20silk%20champagne",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=rok%20lilit%20satin%20silk%20champagne",
+                         "desc":  "Bahan premium satin velvet dengan kilau champagne yang lembut, tidak terawang, dan jatuhnya anggun mengikuti langkah kaki.",
+                         "materials":  "Satin Silk Velvet Premium Tebal Halus"
+                     },
+                     {
+                         "id":  "mprod-3",
+                         "name":  "Rok Plisket Batik Broken White Cream",
+                         "category":  "rok",
+                         "categoryLabel":  "Kain \u0026 Rok Batik",
+                         "color":  "Cream / Broken White",
+                         "colorFamily":  "cream",
+                         "price":  135000,
+                         "originalPrice":  175000,
+                         "store":  "Batik Solo Kencana Official",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "rating":  4.8,
+                         "soldCount":  "540+ Terjual",
+                         "img":  "https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=rok%20plisket%20batik%20cream%20broken%20white",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=rok%20plisket%20batik%20cream%20broken%20white",
+                         "desc":  "Motif batik modern dengan dasar krem broken white yang bersih, plisket rapi awet dan pinggang karet lentur nyaman.",
+                         "materials":  "Silky Foil Halus \u0026 Elastis"
+                     },
+                     {
+                         "id":  "mprod-4",
+                         "name":  "Kebaya Kutubaru Brokat Sage Green Modern",
+                         "category":  "kebaya",
+                         "categoryLabel":  "Kebaya Modern",
+                         "color":  "Sage Green",
+                         "colorFamily":  "sage",
+                         "price":  265000,
+                         "originalPrice":  350000,
+                         "store":  "Batik \u0026 Kebaya Heritage",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "rating":  4.8,
+                         "soldCount":  "510+ Terjual",
+                         "img":  "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=kebaya%20kutubaru%20sage%20green%20modern",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=kebaya%20kutubaru%20sage%20green%20modern",
+                         "desc":  "Kebaya kutubaru modern dengan warna sage green sejuk, aksen payet kristal halus di garis dada dengan siluet ramping.",
+                         "materials":  "Brokat Tile Halus \u0026 Furing Hyget Premium"
+                     },
+                     {
+                         "id":  "mprod-5",
+                         "name":  "Rok Lilit Songket Palembang Emas (Gold)",
+                         "category":  "rok",
+                         "categoryLabel":  "Tenun \u0026 Songket",
+                         "color":  "Gold / Emas",
+                         "colorFamily":  "gold",
+                         "price":  195000,
+                         "originalPrice":  260000,
+                         "store":  "Tenun Songket Nusantara",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "rating":  4.9,
+                         "soldCount":  "390+ Terjual",
+                         "img":  "https://images.unsplash.com/photo-1590736704728-f4730bb30770?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=rok%20lilit%20songket%20palembang%20emas%20gold",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=rok%20lilit%20songket%20palembang%20emas%20gold",
+                         "desc":  "Kilau benang songket emas timbul yang megah berkelas ningrat. Dilengkapi ring gesper pengikat praktis untuk berbagai ukuran pinggang.",
+                         "materials":  "Tenun ATBM Benang Emas Kilau Mewah"
+                     },
+                     {
+                         "id":  "mprod-6",
+                         "name":  "Rok Plisket Tenun Beige Natural Khaki",
+                         "category":  "rok",
+                         "categoryLabel":  "Kain \u0026 Rok Pesta",
+                         "color":  "Beige / Khaki",
+                         "colorFamily":  "beige",
+                         "price":  140000,
+                         "originalPrice":  185000,
+                         "store":  "Batik Aruna Official",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "rating":  4.9,
+                         "soldCount":  "480+ Terjual",
+                         "img":  "https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=rok%20plisket%20tenun%20beige%20natural",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=rok%20plisket%20tenun%20beige%20natural",
+                         "desc":  "Rona beige oat natural yang sangat estetik dipadukan dengan kebaya sage green atau earth tone, memberi kesan adem dan anggun.",
+                         "materials":  "Semi Sutra Silky Import Halus"
+                     },
+                     {
+                         "id":  "mprod-7",
+                         "name":  "Kebaya Asimetris Navy Tile Bordir Payet",
+                         "category":  "kebaya",
+                         "categoryLabel":  "Kebaya Modern",
+                         "color":  "Navy Blue",
+                         "colorFamily":  "navy",
+                         "price":  295000,
+                         "originalPrice":  390000,
+                         "store":  "Royal Kebaya Boutique",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "rating":  4.9,
+                         "soldCount":  "370+ Terjual",
+                         "img":  "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=kebaya%20asimetris%20navy%20blue%20tile%20payet",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=kebaya%20asimetris%20navy%20blue%20tile%20payet",
+                         "desc":  "Potongan asimetris modern yang elegan berwibawa dengan selendang tile samping menjuntai indah bertabur payet kristal mutiara.",
+                         "materials":  "Tile Bordir Payet \u0026 Satin Roberto Cavalli"
+                     },
+                     {
+                         "id":  "mprod-8",
+                         "name":  "Rok Songket Minang Perak Silver Metalik",
+                         "category":  "rok",
+                         "categoryLabel":  "Tenun \u0026 Songket",
+                         "color":  "Silver / Perak",
+                         "colorFamily":  "silver",
+                         "price":  185000,
+                         "originalPrice":  245000,
+                         "store":  "Songket Pandai Sikek Official",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "rating":  4.9,
+                         "soldCount":  "430+ Terjual",
+                         "img":  "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=rok%20songket%20minang%20perak%20silver",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=rok%20songket%20minang%20perak%20silver",
+                         "desc":  "Kemilau benang perak metalik yang dingin dan mewah. Menghadirkan cool-tone contrast berwibawa tinggi saat dipadukan dengan kebaya navy.",
+                         "materials":  "Tenun Halus Benang Perak Metalik"
+                     },
+                     {
+                         "id":  "mprod-9",
+                         "name":  "Rok Plisket Batik Truntum Abu-Abu Modern",
+                         "category":  "rok",
+                         "categoryLabel":  "Kain \u0026 Rok Batik",
+                         "color":  "Abu-Abu / Silver Grey",
+                         "colorFamily":  "abu",
+                         "price":  130000,
+                         "originalPrice":  170000,
+                         "store":  "Batik Danar Hadi Official",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "rating":  4.8,
+                         "soldCount":  "620+ Terjual",
+                         "img":  "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=rok%20plisket%20batik%20truntum%20abu%20abu",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=rok%20plisket%20batik%20truntum%20abu%20abu",
+                         "desc":  "Motif truntum klasik yang dibalut gradasi abu-abu modern, plisket fleksibel tidak mudah kusut dan nyaman melangkah.",
+                         "materials":  "Polyester Silky Sanforized"
+                     },
+                     {
+                         "id":  "mprod-10",
+                         "name":  "Kebaya Peplum Maroon Velvet Beludru Mewah",
+                         "category":  "kebaya",
+                         "categoryLabel":  "Kebaya Modern",
+                         "color":  "Maroon Merah",
+                         "colorFamily":  "maroon",
+                         "price":  320000,
+                         "originalPrice":  430000,
+                         "store":  "Adina Kebaya Atelier",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "rating":  4.9,
+                         "soldCount":  "580+ Terjual",
+                         "img":  "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=kebaya%20peplum%20maroon%20velvet%20beludru",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=kebaya%20peplum%20maroon%20velvet%20beludru",
+                         "desc":  "Kemewahan beludru velvet merah marun bangsawan dengan potongan peplum yang memberi ilusi pinggang ramping dan berkelas.",
+                         "materials":  "Beludru Stretch Premium \u0026 Payet Mutiara"
+                     },
+                     {
+                         "id":  "mprod-11",
+                         "name":  "Kain Batik Tulis Sogan Hitam Pekat Klasik",
+                         "category":  "rok",
+                         "categoryLabel":  "Kain \u0026 Rok Batik",
+                         "color":  "Hitam Sogan",
+                         "colorFamily":  "hitam",
+                         "price":  165000,
+                         "originalPrice":  220000,
+                         "store":  "Batik Keris Solo Official",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "rating":  4.9,
+                         "soldCount":  "710+ Terjual",
+                         "img":  "assets/softpink-model-5.jpg",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=kain%20batik%20tulis%20sogan%20hitam%20pekat",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=kain%20batik%20tulis%20sogan%20hitam%20pekat",
+                         "desc":  "Motif parang sogan klasik berdasar hitam pekat, kontras memukau dengan kebaya maroon maupun dusty pink.",
+                         "materials":  "Katun Primisima Sanforized Halus"
+                     },
+                     {
+                         "id":  "mprod-12",
+                         "name":  "Kebaya Selendang Asimetris Blush Pink Mutiara",
+                         "category":  "kebaya",
+                         "categoryLabel":  "Kebaya Modern",
+                         "color":  "Blush Pink",
+                         "colorFamily":  "softpink",
+                         "price":  310000,
+                         "originalPrice":  420000,
+                         "store":  "Kamaya Official Store",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "rating":  4.9,
+                         "soldCount":  "340+ Terjual",
+                         "img":  "assets/softpink-model-2.jpg",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=kebaya%20selendang%20blush%20pink%20asimetris",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=kebaya%20selendang%20blush%20pink%20asimetris",
+                         "desc":  "Selendang brokat anggun di pundak dengan detail payet berkilau lembut dan potongan body-fit yang mempesona.",
+                         "materials":  "Chiffon Silk \u0026 Mutiara Air Tawar"
+                     },
+                     {
+                         "id":  "mprod-13",
+                         "name":  "Kebaya Kartini Nude Silk Bordir Flora",
+                         "category":  "kebaya",
+                         "categoryLabel":  "Kebaya Klasik Modern",
+                         "color":  "Nude / Champagne",
+                         "colorFamily":  "nude",
+                         "price":  275000,
+                         "originalPrice":  365000,
+                         "store":  "Kartini Heritage Store",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "rating":  4.8,
+                         "soldCount":  "460+ Terjual",
+                         "img":  "https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=kebaya%20kartini%20nude%20silk%20bordir",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=kebaya%20kartini%20nude%20silk%20bordir",
+                         "desc":  "Siluet kartini klasik berkerah tegak dalam rona nude champagne lembut dengan sulaman bordir flora senada.",
+                         "materials":  "Sutra Organza Premium \u0026 Furing Katun"
+                     },
+                     {
+                         "id":  "mprod-14",
+                         "name":  "Kain Lilit Prada Hitam Kencana Emas",
+                         "category":  "rok",
+                         "categoryLabel":  "Kain \u0026 Rok Batik",
+                         "color":  "Hitam \u0026 Gold Prada",
+                         "colorFamily":  "hitam",
+                         "price":  175000,
+                         "originalPrice":  230000,
+                         "store":  "Batik Kencana Murni",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "rating":  4.9,
+                         "soldCount":  "520+ Terjual",
+                         "img":  "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=kain%20lilit%20prada%20hitam%20kencana",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=kain%20lilit%20prada%20hitam%20kencana",
+                         "desc":  "Garis prada emas berkilau di atas kain hitam pekat. Sangat kontras dan mewah untuk dipadukan dengan kebaya maroon atau hitam.",
+                         "materials":  "Batik Katun Prada Tinta Emas Timbul"
+                     },
+                     {
+                         "id":  "mprod-15",
+                         "name":  "Kebaya Encim Modern Hitam Bordir Bunga",
+                         "category":  "kebaya",
+                         "categoryLabel":  "Kebaya Encim",
+                         "color":  "Hitam Pekat",
+                         "colorFamily":  "hitam",
+                         "price":  260000,
+                         "originalPrice":  340000,
+                         "store":  "Encim Heritage ID",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "rating":  4.8,
+                         "soldCount":  "410+ Terjual",
+                         "img":  "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=kebaya%20encim%20modern%20hitam%20bordir",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=kebaya%20encim%20modern%20hitam%20bordir",
+                         "desc":  "Bordir flora benang emas di kerah v-neck dan ujung lengan berkesan karismatik, klasik, dan modern.",
+                         "materials":  "Katun Jepang Halus \u0026 Bordir Komputer Rapi"
+                     },
+                     {
+                         "id":  "mprod-16",
+                         "name":  "Rok Plisket Batik Parang Cokelat Sogan",
+                         "category":  "rok",
+                         "categoryLabel":  "Kain \u0026 Rok Batik",
+                         "color":  "Cokelat Sogan",
+                         "colorFamily":  "cokelat",
+                         "price":  135000,
+                         "originalPrice":  175000,
+                         "store":  "Batik Danar Hadi Official",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "rating":  4.9,
+                         "soldCount":  "890+ Terjual",
+                         "img":  "https://images.unsplash.com/photo-1607083206869-4c7672e72a8a?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=rok%20plisket%20batik%20parang%20cokelat",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=rok%20plisket%20batik%20parang%20cokelat",
+                         "desc":  "Motif parang klasik sakral bangsawan Jawa, rempel plisket lentur dan elastis nyaman seharian.",
+                         "materials":  "Sutra Silky Halus Lembut"
+                     },
+                     {
+                         "id":  "mprod-17",
+                         "name":  "Kebaya Tunik Brokat Lilac Pastel Lavender",
+                         "category":  "kebaya",
+                         "categoryLabel":  "Kebaya Modern",
+                         "color":  "Lilac / Lavender",
+                         "colorFamily":  "lilac",
+                         "price":  280000,
+                         "originalPrice":  375000,
+                         "store":  "Kamaya Official Store",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "rating":  4.9,
+                         "soldCount":  "410+ Terjual",
+                         "img":  "assets/softpink-model-4.jpg",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=kebaya%20tunik%20brokat%20lilac%20pastel",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=kebaya%20tunik%20brokat%20lilac%20pastel",
+                         "desc":  "Kombinasi brokat bunga kecil warna lilac muda dengan kancing bungkus di depan, manis dan feminin.",
+                         "materials":  "Brokat Prancis \u0026 Furing Roberto Cavalli"
+                     },
+                     {
+                         "id":  "mprod-18",
+                         "name":  "Rok Plisket Satin Silk Lilac Soft Pastel",
+                         "category":  "rok",
+                         "categoryLabel":  "Kain \u0026 Rok Pesta",
+                         "color":  "Lilac Soft",
+                         "colorFamily":  "lilac",
+                         "price":  138000,
+                         "originalPrice":  180000,
+                         "store":  "Silk \u0026 Satin Studio ID",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "rating":  4.8,
+                         "soldCount":  "350+ Terjual",
+                         "img":  "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=rok%20plisket%20satin%20silk%20lilac%20soft",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=rok%20plisket%20satin%20silk%20lilac%20soft",
+                         "desc":  "Rok plisket berkilau lembut warna pastel ungu lilac, sangat serasi untuk paduan kebaya modern.",
+                         "materials":  "Satin Silk Foil Lembut"
+                     },
+                     {
+                         "id":  "mprod-19",
+                         "name":  "Kebaya Janggan Modern Emerald Green Mewah",
+                         "category":  "kebaya",
+                         "categoryLabel":  "Kebaya Modern",
+                         "color":  "Emerald Green",
+                         "colorFamily":  "hijau",
+                         "price":  335000,
+                         "originalPrice":  460000,
+                         "store":  "Royal Kebaya Gallery",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "rating":  4.9,
+                         "soldCount":  "290+ Terjual",
+                         "img":  "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=kebaya%20janggan%20emerald%20green%20mewah",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=kebaya%20janggan%20emerald%20green%20mewah",
+                         "desc":  "Model kerah janggan tinggi khas bangsawan keraton berpadu beludru hijau zamrud dengan kancing perak antik.",
+                         "materials":  "Premium Velvet Stretch \u0026 Kancing Logam Antik"
+                     },
+                     {
+                         "id":  "mprod-20",
+                         "name":  "Rok Songket Tenun Baron Hijau Gold",
+                         "category":  "rok",
+                         "categoryLabel":  "Tenun \u0026 Songket",
+                         "color":  "Hijau Gold / Emas",
+                         "colorFamily":  "gold",
+                         "price":  225000,
+                         "originalPrice":  300000,
+                         "store":  "Tenun Songket Nusantara",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "rating":  4.9,
+                         "soldCount":  "340+ Terjual",
+                         "img":  "https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=rok%20songket%20tenun%20baron%20hijau%20gold",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=rok%20songket%20tenun%20baron%20hijau%20gold",
+                         "desc":  "Tenun baron sutra motif tumpal geometris keemasan, menghadirkan wibawa dan karisma tinggi di acara resmi.",
+                         "materials":  "Sutra ATBM Sintetis Benang Emas"
+                     },
+                     {
+                         "id":  "mprod-21",
+                         "name":  "Kebaya Selendang Bahu Rose Gold Luxury",
+                         "category":  "kebaya",
+                         "categoryLabel":  "Kebaya Modern",
+                         "color":  "Rose Gold",
+                         "colorFamily":  "rosegold",
+                         "price":  310000,
+                         "originalPrice":  420000,
+                         "store":  "Kamaya Official Store",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "rating":  4.9,
+                         "soldCount":  "470+ Terjual",
+                         "img":  "assets/softpink-model-2.jpg",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=kebaya%20selendang%20bahu%20rose%20gold",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=kebaya%20selendang%20bahu%20rose%20gold",
+                         "desc":  "Aksen selendang sifon terpasang anggun di pundak kiri bertabur kristal rose gold, siluet bodycon menawan.",
+                         "materials":  "Chiffon Silk \u0026 Payet Mutiara Rose Gold"
+                     },
+                     {
+                         "id":  "mprod-22",
+                         "name":  "Rok Lilit Songket Palembang Rose Gold",
+                         "category":  "rok",
+                         "categoryLabel":  "Tenun \u0026 Songket",
+                         "color":  "Rose Gold Tembaga",
+                         "colorFamily":  "rosegold",
+                         "price":  195000,
+                         "originalPrice":  260000,
+                         "store":  "Tenun Songket Nusantara",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "rating":  4.8,
+                         "soldCount":  "430+ Terjual",
+                         "img":  "https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=rok%20lilit%20songket%20palembang%20rose%20gold",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=rok%20lilit%20songket%20palembang%20rose%20gold",
+                         "desc":  "Kilau tembaga kemerahan rose gold mewah, tekstur tebal kokoh namun lembut dan mudah dibentuk lilit.",
+                         "materials":  "Songket Benang Tembaga Halus"
+                     },
+                     {
+                         "id":  "mprod-23",
+                         "name":  "Kebaya Kutubaru Beludru Hitam Keraton",
+                         "category":  "kebaya",
+                         "categoryLabel":  "Kebaya Modern",
+                         "color":  "Hitam Elegan",
+                         "colorFamily":  "hitam",
+                         "price":  290000,
+                         "originalPrice":  395000,
+                         "store":  "Batik Keris Solo",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "rating":  4.9,
+                         "soldCount":  "520+ Terjual",
+                         "img":  "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=kebaya%20kutubaru%20beludru%20hitam%20keraton",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=kebaya%20kutubaru%20beludru%20hitam%20keraton",
+                         "desc":  "Model kutubaru klasik khas putri keraton Yogyakarta, beludru hitam pekat dengan lis pita emas bordir.",
+                         "materials":  "Beludru Velvet Halus \u0026 Renda Gold"
+                     },
+                     {
+                         "id":  "mprod-24",
+                         "name":  "Rok Batik Tulis Parang Barong Gold Emas",
+                         "category":  "rok",
+                         "categoryLabel":  "Kain \u0026 Rok Batik",
+                         "color":  "Gold / Cokelat Emas",
+                         "colorFamily":  "gold",
+                         "price":  175000,
+                         "originalPrice":  230000,
+                         "store":  "Batik Solo Kencana Official",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "rating":  4.9,
+                         "soldCount":  "660+ Terjual",
+                         "img":  "https://images.unsplash.com/photo-1607083206869-4c7672e72a8a?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=rok%20batik%20parang%20barong%20gold%20emas",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=rok%20batik%20parang%20barong%20gold%20emas",
+                         "desc":  "Sentuhan prada emas berkilau di atas motif parang barong, serasi luar biasa dipadukan dengan kebaya hitam.",
+                         "materials":  "Katun Primis Prada Emas Tahan Cuci"
+                     },
+                     {
+                         "id":  "mprod-25",
+                         "name":  "Kebaya Modern Peplum Mustard Yellow Warm",
+                         "category":  "kebaya",
+                         "categoryLabel":  "Kebaya Modern",
+                         "color":  "Mustard / Kuning Kunyit",
+                         "colorFamily":  "gold",
+                         "price":  270000,
+                         "originalPrice":  350000,
+                         "store":  "Kamaya Official Store",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "rating":  4.8,
+                         "soldCount":  "310+ Terjual",
+                         "img":  "https://images.unsplash.com/photo-1518049362265-d5b2a6467637?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=kebaya%20modern%20peplum%20mustard%20yellow",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=kebaya%20modern%20peplum%20mustard%20yellow",
+                         "desc":  "Warna kuning hangat mustard membuat penampilan ceria dan fotogenik di kamera, berpadu cantik dengan rok gelap.",
+                         "materials":  "Brokat Tile Halus \u0026 Furing Adem"
+                     },
+                     {
+                         "id":  "mprod-26",
+                         "name":  "Rok Lilit Batik Kawung Hitam Putih Monokrom",
+                         "category":  "rok",
+                         "categoryLabel":  "Kain \u0026 Rok Batik",
+                         "color":  "Hitam \u0026 Putih",
+                         "colorFamily":  "hitam",
+                         "price":  135000,
+                         "originalPrice":  175000,
+                         "store":  "Batik Trusmi Cirebon Official",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "rating":  4.8,
+                         "soldCount":  "520+ Terjual",
+                         "img":  "https://images.unsplash.com/photo-1502716119720-b23a93e5fe1b?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=rok%20lilit%20batik%20kawung%20hitam%20putih",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=rok%20lilit%20batik%20kawung%20hitam%20putih",
+                         "desc":  "Motif kawung geometris suci dalam palet monokrom modern, praktis dililitkan dengan buckle cincin.",
+                         "materials":  "Katun Sanforized Halus"
+                     },
+                     {
+                         "id":  "mprod-27",
+                         "name":  "Kebaya Organza Glass Sky Blue Pastel",
+                         "category":  "kebaya",
+                         "categoryLabel":  "Kebaya Modern",
+                         "color":  "Sky Blue / Biru Langit",
+                         "colorFamily":  "navy",
+                         "price":  260000,
+                         "originalPrice":  340000,
+                         "store":  "Kamaya Official Store",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "rating":  4.8,
+                         "soldCount":  "340+ Terjual",
+                         "img":  "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=kebaya%20organza%20glass%20sky%20blue",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=kebaya%20organza%20glass%20sky%20blue",
+                         "desc":  "Material organza semi transparan dengan bordir bunga biru es berkilau, ringan dan memberikan efek melayang lembut.",
+                         "materials":  "Organza Premium \u0026 Inner Silk"
+                     },
+                     {
+                         "id":  "mprod-28",
+                         "name":  "Rok Plisket Tenun Sutra Silver Abu Mutiara",
+                         "category":  "rok",
+                         "categoryLabel":  "Kain \u0026 Rok Pesta",
+                         "color":  "Silver Abu Mutiara",
+                         "colorFamily":  "silver",
+                         "price":  145000,
+                         "originalPrice":  190000,
+                         "store":  "Silk \u0026 Satin Studio ID",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "rating":  4.9,
+                         "soldCount":  "480+ Terjual",
+                         "img":  "https://images.unsplash.com/photo-1544441893-675973e31985?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=rok%20plisket%20sutra%20silver%20abu%20mutiara",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=rok%20plisket%20sutra%20silver%20abu%20mutiara",
+                         "desc":  "Kilau sejuk silver metalik berpadu abu-abu lembut, sangat cocok untuk wisuda pagi maupun resepsi malam.",
+                         "materials":  "Sutra Silky Halus \u0026 Plisket Rapi"
+                     },
+                     {
+                         "id":  "mprod-29",
+                         "name":  "Kebaya Bali Modern Brokat Semanggi Dusty Pink",
+                         "category":  "kebaya",
+                         "categoryLabel":  "Kebaya Modern",
+                         "color":  "Dusty Pink Muda",
+                         "colorFamily":  "softpink",
+                         "price":  235000,
+                         "originalPrice":  310000,
+                         "store":  "Batik \u0026 Kebaya Heritage",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "rating":  4.9,
+                         "soldCount":  "590+ Terjual",
+                         "img":  "assets/softpink-model-3.jpg",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=kebaya%20bali%20modern%20brokat%20dusty%20pink",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=kebaya%20bali%20modern%20brokat%20dusty%20pink",
+                         "desc":  "Gaya khas Bali dengan obi pita pinggang yang membentuk lekuk pinggang semampai, brokat semanggi fleksibel stretch.",
+                         "materials":  "Brokat Sofiat Sofia Stretch \u0026 Obi Satin"
+                     },
+                     {
+                         "id":  "mprod-30",
+                         "name":  "Rok Lilit Batik Solo Prada Emas Cream",
+                         "category":  "rok",
+                         "categoryLabel":  "Kain \u0026 Rok Batik",
+                         "color":  "Cream Gold Prada",
+                         "colorFamily":  "cream",
+                         "price":  155000,
+                         "originalPrice":  205000,
+                         "store":  "Batik Solo Kencana Official",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "rating":  4.9,
+                         "soldCount":  "740+ Terjual",
+                         "img":  "https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=rok%20lilit%20batik%20solo%20prada%20cream",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=rok%20lilit%20batik%20solo%20prada%20cream",
+                         "desc":  "Motif semen rante khas Solo dengan taburan serbuk prada emas di atas latar krem bersih, sakral dan mewah.",
+                         "materials":  "Katun Primisima Prada Emas Halus"
+                     },
+                     {
+                         "id":  "mprod-31",
+                         "name":  "Kebaya Kurung Melayu Modern Maroon Satin Payet",
+                         "category":  "kebaya",
+                         "categoryLabel":  "Kebaya Modern",
+                         "color":  "Maroon Gelap",
+                         "colorFamily":  "maroon",
+                         "price":  340000,
+                         "originalPrice":  470000,
+                         "store":  "Royal Kebaya Gallery",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "rating":  4.9,
+                         "soldCount":  "360+ Terjual",
+                         "img":  "https://images.unsplash.com/photo-1518049362265-d5b2a6467637?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=kebaya%20kurung%20melayu%20modern%20maroon",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=kebaya%20kurung%20melayu%20modern%20maroon",
+                         "desc":  "Siluet kurung Melayu longgar yang sopan syar\u0027i namun mewah berkat taburan bordir bunga dan payet di ujung lengan.",
+                         "materials":  "Satin Silk Duchess Tebal Berkilau"
+                     },
+                     {
+                         "id":  "mprod-32",
+                         "name":  "Rok Plisket Songket Champagne Ivory",
+                         "category":  "rok",
+                         "categoryLabel":  "Tenun \u0026 Songket",
+                         "color":  "Champagne Ivory",
+                         "colorFamily":  "champagne",
+                         "price":  160000,
+                         "originalPrice":  215000,
+                         "store":  "Tenun Songket Nusantara",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "rating":  4.8,
+                         "soldCount":  "420+ Terjual",
+                         "img":  "https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=rok%20plisket%20songket%20champagne%20ivory",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=rok%20plisket%20songket%20champagne%20ivory",
+                         "desc":  "Motif songket tenun mini dalam rempel plisket rapi warna gading champagne, serbaguna dipadankan dengan aneka warna kebaya.",
+                         "materials":  "Tenun Silky Songket Mesin"
+                     },
+                     {
+                         "rating":  4.9,
+                         "desc":  "Lip mousse bertekstur velvet lembut dengan rona powdery pink yang serasi dengan kebaya soft pink dan riasan natural soft glam.",
+                         "categoryLabel":  "Makeup \u0026 Beauty",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=wardah%20velvet%20lip%20rosy%20bloom",
+                         "img":  "https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                         "soldCount":  "1.8k+ Terjual",
+                         "id":  "mprod-m1",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "category":  "makeup",
+                         "colorFamily":  "softpink",
+                         "store":  "Wardah Beauty Official Store",
+                         "color":  "Soft Pink",
+                         "price":  74000,
+                         "originalPrice":  89000,
+                         "materials":  "Comfort Matte Texture \u0026 Vitamin E Halus",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=wardah%20velvet%20lip%20rosy%20bloom",
+                         "name":  "Wardah Colorfit Velvet Matte Lip Mousse - Rosy Bloom"
+                     },
+                     {
+                         "rating":  5,
+                         "desc":  "Formula tahan hingga 14 jam dengan rona deep maroon berani yang sempurna untuk kebaya merah marun atau malam hari.",
+                         "categoryLabel":  "Makeup \u0026 Beauty",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=make%20over%20powerstay%20matte%20maroon",
+                         "img":  "https://images.unsplash.com/photo-1599733589046-10c005739ef9?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                         "soldCount":  "2.4k+ Terjual",
+                         "id":  "mprod-m2",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "category":  "makeup",
+                         "colorFamily":  "maroon",
+                         "store":  "Make Over Official Store",
+                         "color":  "Maroon Merah",
+                         "price":  129000,
+                         "originalPrice":  145000,
+                         "materials":  "Flexi Film-former \u0026 High Pigment Concentrate",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=make%20over%20powerstay%20matte%20maroon",
+                         "name":  "Make Over Powerstay Transferproof Matte Lip Cream - B12 Vamp Maroon"
+                     },
+                     {
+                         "rating":  4.9,
+                         "desc":  "Cushion berdaya tutup tinggi anti-geser dengan hasil matte alami menyatu di kulit, ideal untuk pemakaian kebaya wisuda seharian.",
+                         "categoryLabel":  "Makeup \u0026 Beauty",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=somethinc%20hooman%20cushion",
+                         "img":  "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                         "soldCount":  "5.2k+ Terjual",
+                         "id":  "mprod-m3",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "category":  "makeup",
+                         "colorFamily":  "champagne",
+                         "store":  "Somethinc Official Store",
+                         "color":  "Nude / Champagne",
+                         "price":  165000,
+                         "originalPrice":  189000,
+                         "materials":  "Antibacterial Sponge, SPF 35, Non-Comedogenic",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=somethinc%20hooman%20cushion",
+                         "name":  "Somethinc Hooman Breathable Cushion SPF 35 PA++++ - Nude Sand"
+                     },
+                     {
+                         "rating":  4.9,
+                         "desc":  "9 warna eyeshadow shimmer dan matte bertema bronze gold netral yang mewah dipadukan dengan kebaya warna apa pun.",
+                         "categoryLabel":  "Makeup \u0026 Beauty",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=esqa%20goddess%20eyeshadow%20palette",
+                         "img":  "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                         "soldCount":  "3.1k+ Terjual",
+                         "id":  "mprod-m4",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "category":  "makeup",
+                         "colorFamily":  "gold",
+                         "store":  "ESQA Cosmetics Official",
+                         "color":  "Gold / Champagne",
+                         "price":  185000,
+                         "originalPrice":  245000,
+                         "materials":  "Ultra-blendable Mineral Formula",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=esqa%20goddess%20eyeshadow%20palette",
+                         "name":  "ESQA Goddess Eyeshadow Palette - Bronze \u0026 Warm Earth"
+                     },
+                     {
+                         "rating":  4.8,
+                         "desc":  "Perona pipi bertekstur lembut halus memberikan kilau segar merona alami pada kulit wajah wanita Indonesia.",
+                         "categoryLabel":  "Makeup \u0026 Beauty",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=luxcrime%20blush%20peach",
+                         "img":  "https://images.unsplash.com/photo-1596704017254-9b121068fb31?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                         "soldCount":  "1.5k+ Terjual",
+                         "id":  "mprod-m5",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "category":  "makeup",
+                         "colorFamily":  "rosegold",
+                         "store":  "Luxcrime Beauty ID",
+                         "color":  "Rose Gold / Peach",
+                         "price":  95000,
+                         "originalPrice":  120000,
+                         "materials":  "Silky Micro-powder \u0026 Jojoba Oil",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=luxcrime%20blush%20peach",
+                         "name":  "Luxcrime Warm Blush On Silk Velvet - Peach Sunset"
+                     },
+                     {
+                         "rating":  4.9,
+                         "desc":  "Maskara tahan air dan keringat hingga 24 jam dengan sikat lentur yang memanjangkan dan melentikkan bulu mata tanpa menggumpal.",
+                         "categoryLabel":  "Makeup \u0026 Beauty",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=maybelline%20sky%20high%20mascara",
+                         "img":  "https://images.unsplash.com/photo-1503236823255-94609f598e71?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                         "soldCount":  "8.9k+ Terjual",
+                         "id":  "mprod-m6",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "category":  "makeup",
+                         "colorFamily":  "hitam",
+                         "store":  "Maybelline New York Official",
+                         "color":  "Hitam Pekat",
+                         "price":  139000,
+                         "originalPrice":  169000,
+                         "materials":  "Bamboo Extract \u0026 Fiber Waterproof",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=maybelline%20sky%20high%20mascara",
+                         "name":  "Maybelline Lash Sensational Sky High Waterproof Mascara - Very Black"
+                     },
+                     {
+                         "rating":  4.9,
+                         "desc":  "Bedak tabur partikel mikro super halus yang menyamarkan pori-pori dan mengontrol minyak berlebih tanpa membuat makeup tebal.",
+                         "categoryLabel":  "Makeup \u0026 Beauty",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=mother%20of%20pearl%20microblur%20powder",
+                         "img":  "https://images.unsplash.com/photo-1590156221122-c748e78f2a23?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                         "soldCount":  "4.7k+ Terjual",
+                         "id":  "mprod-m7",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "category":  "makeup",
+                         "colorFamily":  "cream",
+                         "store":  "Mother of Pearl by Tasya Farasya",
+                         "color":  "Putih / Translucent",
+                         "price":  149000,
+                         "originalPrice":  179000,
+                         "materials":  "Niacinamide, Vitamin E \u0026 Oil Control Polymer",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=mother%20of%20pearl%20microblur%20powder",
+                         "name":  "Mother of Pearl Microblur Translucent Loose Powder"
+                     },
+                     {
+                         "rating":  4.8,
+                         "desc":  "Lip tint bernutrisi serum dengan rona terracotta hangat yang natural dan tahan lama di bibir.",
+                         "categoryLabel":  "Makeup \u0026 Beauty",
+                         "tiktokUrl":  "https://www.tiktok.com/search?q=dear%20me%20beauty%20lip%20tint%20terracotta",
+                         "img":  "https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format\u0026fit=crop\u0026w=500\u0026q=80",
+                         "soldCount":  "3.8k+ Terjual",
+                         "id":  "mprod-m8",
+                         "marketplace":  "Shopee Mall \u0026 TikTok Shop",
+                         "category":  "makeup",
+                         "colorFamily":  "terracotta",
+                         "store":  "Dear Me Beauty Official",
+                         "color":  "Terracotta / Bata",
+                         "price":  69000,
+                         "originalPrice":  89000,
+                         "materials":  "Rosehip Oil \u0026 Argan Oil",
+                         "shopeeUrl":  "https://shopee.co.id/search?keyword=dear%20me%20beauty%20lip%20tint%20terracotta",
+                         "name":  "Dear Me Beauty Serum Lip Tint - Dear Alyssa Terracotta"
+                     }
+                 ]
+}

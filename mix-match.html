@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KAMAYA - 3. Halaman Mix & Match Rok dan Kebaya</title>
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Standalone view focus */
+    body {
+      background: var(--bg-cream, #FAF7F2);
+    }
+    .standalone-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem 5rem;
+    }
+    .back-home-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: white;
+      border: 1px solid var(--border-light, #EFE8E2);
+      padding: 0.85rem 1.25rem;
+      border-radius: 999px;
+      margin-bottom: 2rem;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+    }
+    .back-home-banner a {
+      color: var(--rose-primary, #D47B78);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==================== HEADER KAMAYA ==================== -->
+  <header class="header">
+    <div class="nav-container">
+      <div class="logo-area" onclick="window.location.href='index.html'">
+        <img src="assets/logo.png" onerror="this.src='assets/logo.jpg'" alt="Logo KAMAYA" class="brand-logo-img">
+        <div>
+          <div class="logo-text-row">
+            <h1 class="logo-text">KAMAYA</h1>
+          </div>
+          <span class="logo-tagline">Selaras dalam Anggun</span>
+        </div>
+      </div>
+      
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          <span>Beranda</span>
+        </a>
+        <a href="mix-match.html" class="nav-link active">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/></svg>
+          <span>Mix & Match (Fitur Khusus)</span>
+        </a>
+      </nav>
+
+      <div class="header-action">
+        <button class="btn-pill-soft" onclick="quickRandomMatch()">
+          <span class="sparkle-icon">✨</span>
+          <span class="btn-text">Inspirasi Cepat</span>
+        </button>
+        <button class="btn-pill-admin" onclick="openOwnerAdminModal()" title="Mode Pemilik Aplikasi (Ubah Foto, Model, MUA, Produk)">
+          <span class="sparkle-icon">👑</span>
+          <span class="btn-text">Mode Pemilik</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="standalone-container">
+    <div class="back-home-banner">
+      <a href="index.html">
+        <span>← Buka Aplikasi Utama (index.html)</span>
+      </a>
+      <span style="font-size:0.82rem; color:var(--text-muted);">Halaman 3: Fitur Khusus Mix & Match Rok dan Kebaya</span>
+    </div>
+
+    <!-- ==================== 3. HALAMAN MIX & MATCH ROK DAN KEBAYA ==================== -->
+    <section id="page-mix-match" class="page-section active" style="display:block;">
+      <div class="page-intro">
+        <span class="badge-pill">✦ 3. Halaman Mix & Match Rok dan Kebaya ✦</span>
+        <h2 class="page-title">Studio Mix & Match Rok dan Kebaya Modern</h2>
+        <p class="page-desc">Fitur khusus untuk menemukan kombinasi warna rok dan kebaya yang cocok dan serasi. Pilih warna & model kebaya favoritmu, temukan rekomendasi warna rok berdasarkan konsep <b>Elegan, Klasik, Soft, dan Modern</b>, pelajari alasan gaya profesional mengapa kedua warna serasi, dan belanja produk kebaya & rok online langsung di marketplace resmi.</p>
+      </div>
+
+      <!-- Quick Preset Inspiration Bar (4 Core Combinations Highlighted) -->
+      <div class="mix-match-presets-card">
+        <div class="presets-header">
+          <div class="presets-title-wrap">
+            <span class="presets-icon">🌟</span>
+            <div>
+              <h4 class="presets-title">Inspirasi Paduan Warna Terfavorit</h4>
+              <p class="presets-sub">Klik paduan di bawah ini untuk melihat kombinasi visual dan alasan gayanya secara instan:</p>
+            </div>
+          </div>
+          <button class="btn-sm btn-ghost" onclick="quickRandomMatch()">
+            <span>🎲 Acak Paduan</span>
+          </button>
+        </div>
+        <div class="preset-pills-grid">
+          <button class="preset-pill-btn active-preset" id="preset-dustypink" onclick="applyMixMatchPreset('softpink', 'champagne')">
+            <span class="preset-swatches">
+              <span class="swatch-dot" style="background:#D8A4A9;" title="Dusty Pink"></span>
+              <span class="swatch-plus">+</span>
+              <span class="swatch-dot" style="background:#E8D8C8;" title="Champagne / Cream"></span>
+            </span>
+            <div class="preset-text-wrap">
+              <span class="preset-name">Dusty Pink + Champagne / Cream</span>
+              <span class="preset-tag concept-tag-soft">🌸 Konsep Soft & Elegan</span>
+            </div>
+          </button>
+
+          <button class="preset-pill-btn" id="preset-sage" onclick="applyMixMatchPreset('sage', 'gold')">
+            <span class="preset-swatches">
+              <span class="swatch-dot" style="background:#8FA89B;" title="Sage Green"></span>
+              <span class="swatch-plus">+</span>
+              <span class="swatch-dot" style="background:#D4AF37;" title="Gold / Beige"></span>
+            </span>
+            <div class="preset-text-wrap">
+              <span class="preset-name">Sage Green + Gold / Beige</span>
+              <span class="preset-tag concept-tag-elegan">✨ Konsep Elegan & Soft</span>
+            </div>
+          </button>
+
+          <button class="preset-pill-btn" id="preset-navy" onclick="applyMixMatchPreset('navy', 'silver')">
+            <span class="preset-swatches">
+              <span class="swatch-dot" style="background:#1B2A4A;" title="Navy Blue"></span>
+              <span class="swatch-plus">+</span>
+              <span class="swatch-dot" style="background:#D3D7DB;" title="Silver / Abu-abu"></span>
+            </span>
+            <div class="preset-text-wrap">
+              <span class="preset-name">Navy + Silver / Abu-abu</span>
+              <span class="preset-tag concept-tag-modern">💎 Konsep Modern & Elegan</span>
+            </div>
+          </button>
+
+          <button class="preset-pill-btn" id="preset-maroon" onclick="applyMixMatchPreset('maroon', 'hitam')">
+            <span class="preset-swatches">
+              <span class="swatch-dot" style="background:#800020;" title="Maroon Merah"></span>
+              <span class="swatch-plus">+</span>
+              <span class="swatch-dot" style="background:#1E1E1E;" title="Hitam / Champagne"></span>
+            </span>
+            <div class="preset-text-wrap">
+              <span class="preset-name">Maroon + Hitam / Champagne</span>
+              <span class="preset-tag concept-tag-klasik">🏛️ Konsep Klasik & Elegan</span>
+            </div>
+          </button>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE STUDIO CONTROLS (Pilihan Warna, Model, Konsep & Rekomendasi Rok) -->
+      <div class="mixmatch-studio-controls">
+        <!-- 1. Filter Konsep Penampilan -->
+        <div class="studio-control-block">
+          <div class="control-block-header">
+            <div class="control-icon-circle">🎯</div>
+            <div>
+              <h4 class="control-title">Rekomendasi Berdasarkan Konsep Penampilan:</h4>
+              <p class="control-desc">Pilih konsep gaya untuk menyaring kebaya dan rekomendasi warna rok yang selaras</p>
+            </div>
+          </div>
+          <div class="concept-filter-tabs" id="conceptFilterTabs">
+            <button class="concept-tab-btn active" data-concept="all" onclick="filterByConcept('all', this)">
+              <span class="concept-icon">🌟</span>
+              <span>Semua Konsep</span>
+            </button>
+            <button class="concept-tab-btn" data-concept="soft" onclick="filterByConcept('soft', this)">
+              <span class="concept-icon">🌸</span>
+              <span>Soft (Lembut & Manis)</span>
+            </button>
+            <button class="concept-tab-btn" data-concept="elegan" onclick="filterByConcept('elegan', this)">
+              <span class="concept-icon">✨</span>
+              <span>Elegan (Mewah & Berkelas)</span>
+            </button>
+            <button class="concept-tab-btn" data-concept="klasik" onclick="filterByConcept('klasik', this)">
+              <span class="concept-icon">🏛️</span>
+              <span>Klasik (Tradisional Timeless)</span>
+            </button>
+            <button class="concept-tab-btn" data-concept="modern" onclick="filterByConcept('modern', this)">
+              <span class="concept-icon">💎</span>
+              <span>Modern (Chic & Kontemporer)</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 2. Pilihan Warna Kebaya -->
+        <div class="studio-control-block">
+          <div class="control-block-header">
+            <div class="control-icon-circle">🎨</div>
+            <div>
+              <h4 class="control-title">1. Pilihan Warna Kebaya:</h4>
+              <p class="control-desc">Pilih warna kebaya yang ingin kamu kenakan</p>
+            </div>
+          </div>
+          <div class="kebaya-color-swatches-grid" id="kebayaColorSwatchesGrid">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+
+        <!-- 3. Pilihan Model Kebaya -->
+        <div class="studio-control-block">
+          <div class="control-block-header">
+            <div class="control-icon-circle">✂️</div>
+            <div>
+              <h4 class="control-title">2. Pilihan Model Kebaya:</h4>
+              <p class="control-desc">Pilih siluet potongan kebaya yang sesuai bentuk tubuh dan tema acara</p>
+            </div>
+          </div>
+          <div class="kebaya-model-chips-scroll" id="kebayaModelChipsScroll">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+
+        <!-- 4. Rekomendasi Warna Rok yang Serasi -->
+        <div class="studio-control-block highlight-rok-block">
+          <div class="control-block-header">
+            <div class="control-icon-circle">👗</div>
+            <div>
+              <h4 class="control-title">3. Rekomendasi Warna Rok yang Serasi:</h4>
+              <p class="control-desc" id="rokRecommendationDesc">Berdasarkan warna kebaya aktif, berikut warna rok paling cocok. Klik salah satu untuk memilih rok otomatis:</p>
+            </div>
+          </div>
+          <div class="recommended-skirt-colors-list" id="recommendedSkirtColorsList">
+            <!-- Rendered dynamically by JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- VISUAL PREVIEW STAGE (Gambar Visual Kombinasi Kebaya dan Rok) -->
+      <div class="preview-stage-container">
+        <div class="preview-header">
+          <div class="preview-header-left">
+            <div class="preview-badge-score" id="matchScoreBadge">
+              <span class="score-icon">✨</span>
+              <span class="score-text">Kecocokan: 99% (Sangat Harmonis & Selaras)</span>
+            </div>
+            <div class="preview-mode-switch">
+              <button class="mode-switch-btn active" id="btnModePieces" onclick="setMixMatchViewMode('pieces')">
+                <span>👔 Potongan Busana Visual</span>
+              </button>
+              <button class="mode-switch-btn" id="btnModeModel" onclick="setMixMatchViewMode('model')">
+                <span>💃 Fitting Model Virtual</span>
+              </button>
+            </div>
+          </div>
+          <div class="preview-actions">
+            <button class="btn-sm btn-ghost btn-with-icon" onclick="openModelPhotoModal()">
+              <span>📷 Ubah Foto Model</span>
+            </button>
+            <button class="btn-sm btn-ghost" onclick="resetMixMatch()">Reset Pilihan</button>
+            <button class="btn-sm btn-accent" onclick="saveCombination()">❤️ Simpan Look</button>
+          </div>
+        </div>
+
+        <div class="preview-stage-body">
+          <!-- MODE 1: POTONGAN BUSANA DUAL VISUAL -->
+          <div class="preview-figures" id="previewFiguresView">
+            <!-- Atasan Preview -->
+            <div class="preview-piece-card" id="topPreviewCard">
+              <div class="piece-card-badge">Atasan Kebaya</div>
+              <div class="piece-img-box">
+                <img id="topPreviewImg" src="assets/softpink-model-1.jpg" alt="Atasan Kebaya">
+                <span class="piece-category-tag" id="topPreviewCutTag">Cape Modern Brokat</span>
+              </div>
+              <div class="piece-details">
+                <h4 id="topPreviewTitle">Kebaya Cape Brokat Dusty Pink</h4>
+                <div class="piece-color-row">
+                  <span class="color-dot-indicator" id="topColorDotIndicator" style="background:#D8A4A9;"></span>
+                  <p id="topPreviewColor" class="piece-color-tag">Dusty Pink • Signature Kamaya</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Connector & Harmony Visual -->
+            <div class="preview-connector-column">
+              <div class="connector-circle">+</div>
+              <span class="connector-harmony-badge" id="connectorHarmonyBadge">Harmonis</span>
+              <div class="connector-swatch-duo">
+                <span class="duo-dot" id="duoTopDot" style="background:#D8A4A9;" title="Warna Kebaya"></span>
+                <span class="duo-line"></span>
+                <span class="duo-dot" id="duoBottomDot" style="background:#E8D8C8;" title="Warna Rok"></span>
+              </div>
+            </div>
+
+            <!-- Bawahan Preview -->
+            <div class="preview-piece-card" id="bottomPreviewCard">
+              <div class="piece-card-badge">Bawahan Kain / Rok</div>
+              <div class="piece-img-box">
+                <img id="bottomPreviewImg" src="assets/softpink-model-4.jpg" alt="Bawahan Rok">
+                <span class="piece-category-tag" id="bottomPreviewMotifTag">Satin Silk Lilit</span>
+              </div>
+              <div class="piece-details">
+                <h4 id="bottomPreviewTitle">Rok Lilit Satin Silk Champagne</h4>
+                <div class="piece-color-row">
+                  <span class="color-dot-indicator" id="bottomColorDotIndicator" style="background:#E8D8C8;"></span>
+                  <p id="bottomPreviewColor" class="piece-color-tag">Champagne Gold • Soft & Elegan</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MODE 2: FITTING MODEL VIRTUAL / FOTO KAMU -->
+          <div class="preview-model-stage" id="previewModelStage" style="display:none;">
+            <div class="model-visual-display">
+              <div class="model-visual-card">
+                <div class="model-visual-glow" id="modelVisualGlow"></div>
+                <img id="virtualModelImg" src="assets/softpink-model-1.jpg" onerror="this.src='https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?auto=format&fit=crop&w=700&q=80'" alt="Model Virtual" class="model-visual-img">
+                <div class="model-tag-overlay" id="virtualModelTag">
+                  <span class="icon">✨</span>
+                  <span id="virtualModelLabel">Model Terpilih</span>
+                </div>
+                <button class="model-change-overlay-btn" onclick="openModelPhotoModal()">
+                  <span>📷 Ganti / Upload Foto Sendiri</span>
+                </button>
+              </div>
+              <div class="model-wear-badges">
+                <div class="wear-item-badge">
+                  <span class="badge-label">Atasan Kebaya:</span>
+                  <span class="badge-val" id="modelWearTopTitle">Kebaya Cape Brokat Dusty Pink</span>
+                </div>
+                <div class="wear-item-badge">
+                  <span class="badge-label">Bawahan Rok:</span>
+                  <span class="badge-val" id="modelWearBottomTitle">Rok Lilit Satin Silk Champagne</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ALASAN MENGAPA KEDUA WARNA COCOK DIPADUKAN -->
+      <div class="stylist-rationale-section" id="stylistRationaleSection">
+        <div class="rationale-header">
+          <div class="rationale-icon-badge">🪞</div>
+          <div class="rationale-header-info">
+            <span class="rationale-kicker">✦ Analisis Keserasian Warna & Alasan Gaya dari Stylist KAMAYA ✦</span>
+            <h3 class="rationale-title" id="rationaleHeading">Mengapa Perpaduan Dusty Pink & Rok Champagne Sangat Cocok?</h3>
+            <p class="rationale-lead" id="rationaleLead">Perpaduan warna analog lembut yang memancarkan feminitas tingkat tinggi dan keanggunan berkelas tanpa kontras yang menusuk.</p>
+          </div>
+        </div>
+
+        <div class="rationale-grid">
+          <!-- 1. Harmoni Teori Warna -->
+          <div class="rationale-card">
+            <div class="rationale-card-icon">🎨</div>
+            <h4 class="rationale-card-title">1. Harmoni Teori Warna</h4>
+            <p class="rationale-card-desc" id="rationaleTheory">
+              Dusty pink memiliki undertone rose yang lembut dan tenang. Ketika dipadukan dengan kilau champagne atau kelembutan cream, tercipta harmoni analog hangat (warm analogous harmony). Rona champagne bertindak sebagai kanvas netral bercahaya yang mengangkat taburan payet mutiara pada kebaya.
+            </p>
+          </div>
+
+          <!-- 2. Karakter & Kesan Visual -->
+          <div class="rationale-card">
+            <div class="rationale-card-icon">✨</div>
+            <h4 class="rationale-card-title">2. Karakter & Kesan Visual</h4>
+            <p class="rationale-card-desc" id="rationaleMood">
+              Kombinasi ini memancarkan aura manis, feminin, anggun, dan <i>effortlessly classy</i>. Sangat fotogenik di bawah pencahayaan alami maupun lampu gedung, serta memberi ilusi kulit wajah dan tubuh tampak lebih cerah (radiant glow).
+            </p>
+          </div>
+
+          <!-- 3. Kesesuaian Acara -->
+          <div class="rationale-card">
+            <div class="rationale-card-icon">🏛️</div>
+            <h4 class="rationale-card-title">3. Kesesuaian Acara</h4>
+            <p class="rationale-card-desc" id="rationaleOccasions">
+              Sangat ideal untuk prosesi <b>Wisuda Sarjana</b>, acara <b>Lamaran / Pertunangan</b>, foto pre-wedding bernuansa estetik, hingga resepsi pernikahan siang maupun malam hari.
+            </p>
+          </div>
+
+          <!-- 4. Tips Aksesoris & Hijab -->
+          <div class="rationale-card">
+            <div class="rationale-card-icon">💎</div>
+            <h4 class="rationale-card-title">4. Rekomendasi Aksesoris & Hijab</h4>
+            <p class="rationale-card-desc" id="rationaleAccessories">
+              Gunakan hijab pashmina satin/paris warna cream atau champagne muda, bros dada bernuansa rose gold/mutiara, serta sepatu heels pointed-toe nude champagne.
+            </p>
+          </div>
+        </div>
+
+        <div class="rationale-footer-tags" id="stylistTags">
+          <span class="tag-pill">#SignatureKamaya</span>
+          <span class="tag-pill">#DustyPinkLook</span>
+          <span class="tag-pill">#ChampagneSkirt</span>
+          <span class="tag-pill">#WisudaAnggun</span>
+          <span class="tag-pill">#SoftGlam</span>
+        </div>
+      </div>
+
+      <!-- DUAL COLUMN VERTICAL WARDROBE CATALOG -->
+      <div class="wardrobe-section-intro">
+        <h3 class="section-heading">Katalog Busana: Pilih Atasan Kebaya & Rok Pendamping</h3>
+        <p class="section-subheading">Pilih kebaya di sebelah kiri dan pasangkan dengan rok di sebelah kanan untuk melihat hasil harmoninya secara langsung</p>
+      </div>
+
+      <div class="mix-match-dual-grid">
+        <!-- Kolom Kiri: Atasan Kebaya -->
+        <div class="wardrobe-column">
+          <div class="column-header">
+            <div>
+              <h3>1. Pilih Atasan Kebaya Modern</h3>
+              <p class="column-sub" id="topColumnSub">Tersedia beragam warna dan model</p>
+            </div>
+            <span class="count-pill" id="topCountPill">16 Pilihan</span>
+          </div>
+          <div class="items-grid-vertical" id="topItemsList">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+
+        <!-- Kolom Kanan: Bawahan Kain / Rok Batik -->
+        <div class="wardrobe-column">
+          <div class="column-header">
+            <div>
+              <h3>2. Pilih Kain / Rok Pendamping</h3>
+              <p class="column-sub" id="bottomColumnSub">Tersedia bahan songket, batik, satin, & plisket</p>
+            </div>
+            <span class="count-pill" id="bottomCountPill">14 Pilihan</span>
+          </div>
+          <div class="items-grid-vertical" id="bottomItemsList">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== REKOMENDASI PRODUK ROK DAN KEBAYA ONLINE ==================== -->
+      <section class="online-shop-section mixmatch-shop-section" id="mixmatch-online-products">
+        <div class="section-header-flex">
+          <div>
+            <span class="badge-pill">🛍️ Belanja Online Resmi</span>
+            <h3 class="section-heading">Rekomendasi Produk Rok & Kebaya Online</h3>
+            <p class="section-subheading">Koleksi busana kebaya dan rok asli yang dapat dibeli online. Dilengkapi detail warna, harga, nama marketplace resmi, serta tombol langsung ke Shopee dan TikTok Shop.</p>
+          </div>
+          <div class="shop-filter-tabs">
+            <button class="shop-tab-btn active" onclick="filterMixMatchShopCategory('all', this)">Semua Koleksi</button>
+            <button class="shop-tab-btn" onclick="filterMixMatchShopCategory('matching', this)">✨ Sesuai Paduan Aktif</button>
+            <button class="shop-tab-btn" onclick="filterMixMatchShopCategory('kebaya', this)">👗 Kebaya Online</button>
+            <button class="shop-tab-btn" onclick="filterMixMatchShopCategory('rok', this)">👘 Rok & Kain Online</button>
+          </div>
+        </div>
+
+        <div class="shop-products-grid mixmatch-products-grid" id="mixMatchShopProductsGrid">
+          <!-- Populated by JS with Product Card, Photo, Name, Color, Price, Marketplace, Shopee Button, TikTok Button -->
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <!-- Modal Ubah Foto Model -->
+  <div class="modal-overlay" id="modelPhotoModalOverlay" onclick="closeModelPhotoModal(event)">
+    <div class="modal-card modal-card-model" onclick="event.stopPropagation()">
+      <button class="modal-close-btn" onclick="closeModelPhotoModal()">&times;</button>
+      
+      <div class="modal-header-section">
+        <span class="badge-pill">Kustomisasi Visual Model</span>
+        <h3 class="modal-title">📸 Ubah Foto Model Sendiri</h3>
+        <p class="modal-subtitle">
+          Unggah foto kamu sendiri, ambil foto langsung lewat kamera laptop/HP, atau pilih dari koleksi foto model kebaya favorit kami.
+        </p>
+      </div>
+
+      <!-- Tab Buttons -->
+      <div class="modal-tabs">
+        <button class="modal-tab-btn active" id="tabUploadBtn" onclick="switchModelModalTab('upload')">
+          📁 Unggah Foto (File)
+        </button>
+        <button class="modal-tab-btn" id="tabPresetBtn" onclick="switchModelModalTab('preset')">
+          🎭 Galeri Model Pilihan
+        </button>
+        <button class="modal-tab-btn" id="tabUrlBtn" onclick="switchModelModalTab('url')">
+          🔗 Link URL Gambar
+        </button>
+        <button class="modal-tab-btn" id="tabCameraBtn" onclick="switchModelModalTab('camera')">
+          📷 Kamera Langsung
+        </button>
+      </div>
+
+      <!-- Tab Content Area -->
+      <div class="modal-tab-body">
+        
+        <!-- TAB 1: UPLOAD FILE -->
+        <div id="tabContentUpload" class="tab-pane active">
+          <div class="upload-dropzone" id="modelDropzone" onclick="document.getElementById('modelFileInput').click()">
+            <input type="file" id="modelFileInput" accept="image/*" style="display:none;" onchange="handleModelFileSelect(event)">
+            <div class="dropzone-icon">☁️</div>
+            <h4>Klik atau Seret Foto Anda ke Sini</h4>
+            <p>Pilih foto wajah atau seluruh badan dari galeri perangkat (JPG, PNG, WebP)</p>
+            <button type="button" class="btn btn-secondary btn-sm" onclick="event.stopPropagation(); document.getElementById('modelFileInput').click();">
+              📁 Telusuri File Foto
+            </button>
+          </div>
+        </div>
+
+        <!-- TAB 2: PRESET MODELS -->
+        <div id="tabContentPreset" class="tab-pane">
+          <p class="tab-instruction">Pilih salah satu model kebaya di bawah ini untuk diterapkan langsung:</p>
+          <div class="preset-models-grid" id="presetModelsGrid">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+
+        <!-- TAB 3: URL INPUT -->
+        <div id="tabContentUrl" class="tab-pane">
+          <div class="url-input-card">
+            <label for="modelUrlInput" class="input-label">Tempel Link / URL Foto Gambar:</label>
+            <div class="input-action-row">
+              <input type="url" id="modelUrlInput" class="styled-input-field" placeholder="https://images.unsplash.com/...">
+              <button type="button" class="btn btn-primary btn-sm" onclick="applyModelUrlInput()">
+                Lihat Pratinjau
+              </button>
+            </div>
+            <p class="input-note">Mendukung link gambar langsung dengan ekstensi .jpg, .png, .webp atau URL Unsplash.</p>
+          </div>
+        </div>
+
+        <!-- TAB 4: WEBCAM CAMERA -->
+        <div id="tabContentCamera" class="tab-pane">
+          <div class="camera-stream-box">
+            <video id="cameraVideo" autoplay playsinline class="camera-video-stream"></video>
+            <canvas id="cameraCanvas" style="display:none;"></canvas>
+            <div class="camera-actions-bar">
+              <button type="button" class="btn btn-primary" onclick="captureCameraSnapshot()">
+                📸 Ambil Foto Sekarang
+              </button>
+              <button type="button" class="btn btn-secondary btn-sm" onclick="startCameraStream()">
+                🔄 Buka Kamera Ulang
+              </button>
+            </div>
+            <p id="cameraStatusMsg" class="camera-status-text">Izinkan akses kamera browser untuk mengambil foto langsung.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Preview Bar & Actions -->
+      <div class="modal-preview-bar">
+        <div class="preview-bar-left">
+          <div class="preview-thumb-box">
+            <img id="modalPreviewImg" src="" alt="Pratinjau Foto">
+          </div>
+          <div class="preview-thumb-details">
+            <div class="preview-status-pill" id="modalPreviewStatus">
+              Foto Model Aktif
+            </div>
+            <p class="preview-caption" id="modalPreviewCaption">
+              Foto ini akan ditampilkan di Beranda dan Studio Mix & Match.
+            </p>
+          </div>
+        </div>
+
+        <div class="preview-bar-right">
+          <button type="button" class="btn btn-primary" onclick="saveAndApplyModelPhoto()">
+            ✨ Terapkan Foto Model Ini
+          </button>
+          <button type="button" class="btn btn-ghost" onclick="resetModelPhotoToDefault()">
+            ↺ Reset Default
+          </button>
+          <button type="button" class="btn btn-secondary" onclick="closeModelPhotoModal()">
+            Batal
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Modal Detail Produk Online Shop -->
+  <div class="modal-overlay" id="shopProductModalOverlay" onclick="closeShopProductModal(event)">
+    <div class="modal-card" style="max-width:540px;" onclick="event.stopPropagation()">
+      <button class="modal-close-btn" onclick="closeShopProductModal()">&times;</button>
+      <div id="shopProductModalContent">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Owner / Admin Quick Trigger -->
+  <button class="floating-owner-btn" onclick="openOwnerAdminModal()" title="Panel Pemilik Aplikasi (Ubah Foto, Model, MUA, Produk)">
+    <span class="floating-owner-icon">👑</span>
+    <span class="floating-owner-text">Mode Pemilik</span>
+  </button>
+
+  <!-- ==================== PANEL PEMILIK APLIKASI (ADMIN CONTROL CENTER) ==================== -->
+  <div class="modal-overlay" id="ownerAdminModalOverlay" onclick="closeOwnerAdminModal(event)">
+    <div class="modal-card admin-modal-card" onclick="event.stopPropagation()">
+      <div class="admin-modal-header">
+        <div class="admin-modal-title-wrap">
+          <div class="admin-badge-icon">👑</div>
+          <div>
+            <h3 class="modal-title" style="margin:0; font-size:1.35rem;">Panel Pengelola / Pemilik Aplikasi KAMAYA</h3>
+            <p class="modal-subtitle" style="margin:0.2rem 0 0; font-size:0.84rem;">Semua foto model, profil MUA, dan katalog produk dapat diubah secara langsung oleh pemilik aplikasi.</p>
+          </div>
+        </div>
+        <button class="modal-close-btn" onclick="closeOwnerAdminModal()">&times;</button>
+      </div>
+
+      <div class="admin-modal-body">
+        <!-- Admin Navigation Tabs -->
+        <div class="admin-tabs">
+          <button class="admin-tab-btn active" id="adminTabBtnModel" onclick="switchAdminTab('model')">
+            <span>📸 Kelola Foto & Model</span>
+          </button>
+          <button class="admin-tab-btn" id="adminTabBtnMua" onclick="switchAdminTab('mua')">
+            <span>💄 Kelola Profil MUA</span>
+          </button>
+          <button class="admin-tab-btn" id="adminTabBtnProducts" onclick="switchAdminTab('products')">
+            <span>👗 Kelola Katalog Produk & Shopee</span>
+          </button>
+        </div>
+
+        <!-- TAB 1: KELOLA FOTO MODEL -->
+        <div class="admin-tab-pane active" id="adminPaneModel">
+          <div class="admin-form-box">
+            <h4 style="font-size:1.05rem; margin-bottom:0.75rem; color:var(--text-primary);">Pengaturan Foto Model Utama Aplikasi</h4>
+            <p style="font-size:0.86rem; color:var(--text-secondary); margin-bottom:1.25rem;">
+              Ubah foto model kebaya utama yang tampil di seluruh aplikasi. Pemilik dapat menempelkan URL gambar online atau mengunggah file foto langsung dari laptop/HP.
+            </p>
+
+            <div style="display:flex; gap:1.5rem; align-items:flex-start; flex-wrap:wrap; margin-bottom:1.25rem;">
+              <div style="width:140px; height:180px; border-radius:14px; overflow:hidden; border:2px solid var(--border-light); box-shadow:0 4px 12px rgba(0,0,0,0.08); background:#EEE;">
+                <img id="adminCurrentModelPreview" src="assets/softpink-model-1.jpg" onerror="this.src='https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?auto=format&fit=crop&w=500&q=80'" alt="Preview Model" style="width:100%; height:100%; object-fit:cover;">
+              </div>
+              <div style="flex:1; min-width:260px;">
+                <div class="admin-form-field" style="margin-bottom:0.85rem;">
+                  <label for="adminModelPhotoUrl">URL Foto Model (Online Image Link):</label>
+                  <input type="text" id="adminModelPhotoUrl" placeholder="https://images.unsplash.com/..." oninput="previewAdminModelPhoto(this.value)">
+                </div>
+
+                <div class="admin-form-field" style="margin-bottom:0.85rem;">
+                  <label>Atau Unggah File Foto Langsung dari Laptop/HP:</label>
+                  <input type="file" id="adminModelPhotoFile" accept="image/*" onchange="handleAdminModelFileUpload(event)">
+                </div>
+
+                <div class="admin-form-field" style="margin-bottom:1rem;">
+                  <label for="adminModelPhotoLabel">Label / Keterangan Model:</label>
+                  <input type="text" id="adminModelPhotoLabel" placeholder="Contoh: Model Signature Kamaya - Soft Pink">
+                </div>
+
+                <div style="display:flex; gap:0.75rem; flex-wrap:wrap;">
+                  <button type="button" class="btn btn-primary" onclick="saveAdminModelPhoto()">
+                    💾 Simpan Perubahan Foto Model
+                  </button>
+                  <button type="button" class="btn btn-ghost" onclick="resetAdminModelPhoto()">
+                    ↺ Kembalikan Foto Bawaan
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 2: KELOLA PROFIL MUA -->
+        <div class="admin-tab-pane" id="adminPaneMua">
+          <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:1rem; flex-wrap:wrap; gap:0.75rem;">
+            <div>
+              <h4 style="font-size:1.05rem; margin:0; color:var(--text-primary);">Daftar Profil Makeup Artist (MUA)</h4>
+              <span id="adminMuaCountText" style="font-size:0.82rem; color:var(--text-muted);">Memuat data MUA...</span>
+            </div>
+            <button class="btn btn-primary" onclick="openAdminAddMuaForm()">
+              <span>➕ Tambah MUA Baru</span>
+            </button>
+          </div>
+
+          <!-- Form Tambah / Edit MUA (Collapsible) -->
+          <div id="adminMuaFormBox" class="admin-form-box" style="display:none; border:2px solid var(--rose-primary);">
+            <h4 id="adminMuaFormTitle" style="font-size:1.05rem; margin-bottom:1rem; color:var(--rose-primary);">➕ Tambah Profil MUA Baru</h4>
+            <input type="hidden" id="adminMuaEditId" value="">
+
+            <div class="admin-form-grid">
+              <div class="admin-form-field">
+                <label for="adminMuaName">Nama MUA / Studio *</label>
+                <input type="text" id="adminMuaName" placeholder="Contoh: Anggun Makeover Jakarta">
+              </div>
+              <div class="admin-form-field">
+                <label for="adminMuaCategory">Kategori / Tingkat Layanan *</label>
+                <select id="adminMuaCategory">
+                  <option value="Freelance MUA">Freelance MUA (Budget Friendly)</option>
+                  <option value="Semi-Pro MUA">Semi-Pro MUA</option>
+                  <option value="Pro MUA Studio">Pro MUA Studio</option>
+                  <option value="Celebrity & High-End MUA">Celebrity & High-End MUA</option>
+                  <option value="MUA Wisuda & Lamaran">MUA Wisuda & Lamaran</option>
+                </select>
+              </div>
+              <div class="admin-form-field">
+                <label for="adminMuaLocation">Lokasi / Kota *</label>
+                <input type="text" id="adminMuaLocation" placeholder="Contoh: Jakarta Selatan & Sekitarnya">
+              </div>
+              <div class="admin-form-field">
+                <label for="adminMuaPrice">Harga Jasa Mulai Dari (Rp) *</label>
+                <input type="number" id="adminMuaPrice" placeholder="Contoh: 300000">
+              </div>
+              <div class="admin-form-field">
+                <label for="adminMuaRating">Rating (Bintang) *</label>
+                <input type="number" id="adminMuaRating" step="0.1" min="1" max="5" placeholder="Contoh: 4.9">
+              </div>
+              <div class="admin-form-field">
+                <label for="adminMuaPhone">Nomor WhatsApp untuk Booking *</label>
+                <input type="text" id="adminMuaPhone" placeholder="Contoh: 6281234567890">
+              </div>
+            </div>
+
+            <div class="admin-form-grid">
+              <div class="admin-form-field">
+                <label for="adminMuaAvatar">URL Foto Profil MUA</label>
+                <input type="text" id="adminMuaAvatar" placeholder="https://images.unsplash.com/..." oninput="document.getElementById('adminMuaAvatarPreview').src = this.value">
+              </div>
+              <div class="admin-form-field">
+                <label>Atau Upload Foto Profil MUA:</label>
+                <input type="file" accept="image/*" onchange="handleAdminMuaAvatarUpload(event)">
+              </div>
+              <div style="display:flex; align-items:center; gap:0.75rem;">
+                <img id="adminMuaAvatarPreview" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80" style="width:50px; height:50px; border-radius:50%; object-fit:cover; border:1px solid var(--border-light);" alt="Preview">
+                <span style="font-size:0.78rem; color:var(--text-muted);">Preview Avatar</span>
+              </div>
+            </div>
+
+            <div class="admin-form-field" style="margin-bottom:1rem;">
+              <label for="adminMuaBio">Deskripsi & Keahlian Singkat MUA:</label>
+              <textarea id="adminMuaBio" rows="3" placeholder="Jelaskan spesialisasi riasan, merk produk yang dipakai, dan keunggulan MUA..."></textarea>
+            </div>
+
+            <div style="display:flex; gap:0.75rem;">
+              <button type="button" class="btn btn-primary" onclick="saveAdminMua()">
+                💾 Simpan Profil MUA
+              </button>
+              <button type="button" class="btn btn-secondary" onclick="closeAdminMuaForm()">
+                Batal
+              </button>
+            </div>
+          </div>
+
+          <!-- MUA Search & List Container -->
+          <div style="margin-bottom:1rem;">
+            <input type="text" id="adminMuaSearchInput" placeholder="🔍 Cari MUA berdasarkan nama atau kota..." oninput="filterAdminMuaList(this.value)" style="width:100%; padding:0.65rem 1rem; border-radius:10px; border:1px solid var(--border-light);">
+          </div>
+          <div id="adminMuaListContainer" style="max-height:480px; overflow-y:auto; padding-right:0.25rem;">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+
+        <!-- TAB 3: KELOLA PRODUK & MARKETPLACE -->
+        <div class="admin-tab-pane" id="adminPaneProducts">
+          <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:1rem; flex-wrap:wrap; gap:0.75rem;">
+            <div>
+              <h4 style="font-size:1.05rem; margin:0; color:var(--text-primary);">Katalog Produk Fashion (Kebaya & Rok Online)</h4>
+              <span id="adminProductCountText" style="font-size:0.82rem; color:var(--text-muted);">Memuat produk...</span>
+            </div>
+            <button class="btn btn-primary" onclick="openAdminAddProductForm()">
+              <span>➕ Tambah Produk Baru</span>
+            </button>
+          </div>
+
+          <!-- Form Tambah / Edit Produk (Collapsible) -->
+          <div id="adminProductFormBox" class="admin-form-box" style="display:none; border:2px solid var(--rose-primary);">
+            <h4 id="adminProductFormTitle" style="font-size:1.05rem; margin-bottom:1rem; color:var(--rose-primary);">➕ Tambah Produk Online Baru</h4>
+            <input type="hidden" id="adminProductEditId" value="">
+
+            <div class="admin-form-grid">
+              <div class="admin-form-field">
+                <label for="adminProdName">Nama Produk *</label>
+                <input type="text" id="adminProdName" placeholder="Contoh: Kebaya Brokat Modern Soft Pink">
+              </div>
+              <div class="admin-form-field">
+                <label for="adminProdCategory">Kategori Busana *</label>
+                <select id="adminProdCategory">
+                  <option value="kebaya">Kebaya Modern</option>
+                  <option value="rok">Kain & Rok Pesta / Batik</option>
+                </select>
+              </div>
+              <div class="admin-form-field">
+                <label for="adminProdColor">Warna Utama *</label>
+                <input type="text" id="adminProdColor" placeholder="Contoh: Dusty Pink, Sage Green, Champagne, dll">
+              </div>
+              <div class="admin-form-field">
+                <label for="adminProdPrice">Harga Jual (Rp) *</label>
+                <input type="number" id="adminProdPrice" placeholder="Contoh: 285000">
+              </div>
+              <div class="admin-form-field">
+                <label for="adminProdOriginalPrice">Harga Coret / Asli (Rp)</label>
+                <input type="number" id="adminProdOriginalPrice" placeholder="Contoh: 385000">
+              </div>
+              <div class="admin-form-field">
+                <label for="adminProdStore">Nama Toko & Marketplace *</label>
+                <input type="text" id="adminProdStore" placeholder="Contoh: Kamaya Official Store - Shopee Mall">
+              </div>
+            </div>
+
+            <div class="admin-form-grid">
+              <div class="admin-form-field">
+                <label for="adminProdShopeeUrl">Link Produk Shopee (Wajib Langsung ke Shopee) *</label>
+                <input type="url" id="adminProdShopeeUrl" placeholder="https://shopee.co.id/search?keyword=...">
+              </div>
+              <div class="admin-form-field">
+                <label for="adminProdTiktokUrl">Link TikTok Shop</label>
+                <input type="url" id="adminProdTiktokUrl" placeholder="https://www.tiktok.com/search?q=...">
+              </div>
+            </div>
+
+            <div class="admin-form-grid">
+              <div class="admin-form-field">
+                <label for="adminProdImg">URL Foto Produk</label>
+                <input type="text" id="adminProdImg" placeholder="https://images.unsplash.com/..." oninput="document.getElementById('adminProdImgPreview').src = this.value">
+              </div>
+              <div class="admin-form-field">
+                <label>Atau Upload Foto Produk dari File:</label>
+                <input type="file" accept="image/*" onchange="handleAdminProductImgUpload(event)">
+              </div>
+              <div style="display:flex; align-items:center; gap:0.75rem;">
+                <img id="adminProdImgPreview" src="assets/softpink-model-1.jpg" style="width:60px; height:60px; border-radius:10px; object-fit:cover; border:1px solid var(--border-light);" alt="Preview">
+                <span style="font-size:0.78rem; color:var(--text-muted);">Preview Foto</span>
+              </div>
+            </div>
+
+            <div class="admin-form-field" style="margin-bottom:1rem;">
+              <label for="adminProdDesc">Deskripsi Bahan & Detail Produk:</label>
+              <textarea id="adminProdDesc" rows="3" placeholder="Bahan brokat prancis premium furing Roberto Cavalli..."></textarea>
+            </div>
+
+            <div style="display:flex; gap:0.75rem;">
+              <button type="button" class="btn btn-primary" onclick="saveAdminProduct()">
+                💾 Simpan Produk
+              </button>
+              <button type="button" class="btn btn-secondary" onclick="closeAdminProductForm()">
+                Batal
+              </button>
+            </div>
+          </div>
+
+          <!-- Product Filter & List Container -->
+          <div style="display:flex; gap:0.5rem; margin-bottom:1rem; flex-wrap:wrap; align-items:center;">
+            <input type="text" id="adminProdSearchInput" placeholder="🔍 Cari nama produk atau warna..." oninput="filterAdminProductList()" style="flex:1; min-width:200px; padding:0.6rem 0.9rem; border-radius:10px; border:1px solid var(--border-light);">
+            <select id="adminProdCatFilter" onchange="filterAdminProductList()" style="padding:0.6rem 0.9rem; border-radius:10px; border:1px solid var(--border-light);">
+              <option value="all">Semua Kategori</option>
+              <option value="kebaya">Khusus Kebaya</option>
+              <option value="rok">Khusus Rok</option>
+            </select>
+          </div>
+          <div id="adminProductListContainer" style="max-height:480px; overflow-y:auto; padding-right:0.25rem;">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Modal Footer with Factory Reset -->
+      <div style="padding:1rem 1.75rem; background:#FAF7F2; border-top:1px solid var(--border-light); display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.75rem;">
+        <button type="button" class="btn btn-ghost" onclick="confirmResetAllOwnerData()" style="color:#C62828;">
+          ⚠️ Kembalikan Semua ke Data Default Pabrik
+        </button>
+        <button type="button" class="btn btn-secondary" onclick="closeOwnerAdminModal()">
+          Tutup Panel Pengelola
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast">Kombinasi berhasil disimpan! ✨</div>
+
+  <footer class="footer">
+    <div class="footer-bottom">
+      <p>&copy; 2026 KAMAYA. Selaras dalam Anggun. Halaman Mix & Match Rok dan Kebaya. 💖</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
